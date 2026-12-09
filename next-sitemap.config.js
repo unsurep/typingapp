@@ -144,6 +144,29 @@ function collectBlogEntries() {
   return localeSlugMap;
 }
 
+/**
+ * Lesson detail pages (/lessons/<id>) are a dynamic route with no
+ * generateStaticParams, so neither the Next.js build manifest nor the
+ * publicPages list above contains them. Read the lesson ids from the
+ * English curriculum file so every lesson is listed in the sitemap.
+ */
+function collectLessonIds() {
+  const filePath = path.join(__dirname, "lib", "content", "lessons-en.ts");
+  if (!fs.existsSync(filePath)) return [];
+
+  const fileContent = fs.readFileSync(filePath, "utf8");
+  const idRegex = /^\s*"?id"?\s*:\s*(\d+)\s*,/gm;
+  const ids = new Set();
+  let idMatch = idRegex.exec(fileContent);
+
+  while (idMatch) {
+    ids.add(Number(idMatch[1]));
+    idMatch = idRegex.exec(fileContent);
+  }
+
+  return [...ids].sort((a, b) => a - b);
+}
+
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
   siteUrl,
@@ -206,6 +229,20 @@ module.exports = {
           priority: 0.7,
           lastmod: new Date().toISOString(),
           alternateRefs: buildAlternateRefsForPath(postPath),
+        });
+      }
+    }
+
+    const lessonIds = collectLessonIds();
+    for (const locale of locales) {
+      for (const id of lessonIds) {
+        const lessonPath = withLocalePrefix(locale, `/lessons/${id}`);
+        routes.push({
+          loc: lessonPath,
+          changefreq: "weekly",
+          priority: 0.8,
+          lastmod: new Date().toISOString(),
+          alternateRefs: buildAlternateRefsForPath(lessonPath),
         });
       }
     }
