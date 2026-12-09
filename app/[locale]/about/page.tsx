@@ -75,7 +75,7 @@ export default async function AboutPage({
                             href="mailto:support@typingverified.com"
                             className={`${linkInline} text-brand hover:text-brand/80`}
                         >
-                            support@typingverified.com
+                            support@typingverified.com.
                         </a>
                     </p>
                     <p>
