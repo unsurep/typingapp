@@ -6,7 +6,7 @@ export const blogPostsPt: BlogPost[] = [  {
     metaDescription:
       "A velocidade média global de digitação é menor do que a maioria das pessoas espera. Veja como você se classifica por profissão, faixa etária e nível de experiência em 2026.",
     publishDate: "Jan 5, 2026",
-    image: "/blog/what-is-a-good-typing-speed.png",
+    image: "/blog/what-is-a-good-typing-speed.webp",
     content: `
 
 A maioria das pessoas assume que digita em uma velocidade média ou acima da média. A maioria está errada.
@@ -96,7 +96,7 @@ Não é uma lacuna de talento. É uma lacuna de prática.
     metaDescription:
       "Qual geração digita mais rápido? A resposta pode te surpreender. Veja o detalhamento completo da velocidade média de digitação por faixa etária em 2026.",
     publishDate: "Jan 7, 2026",
-    image: "/blog/t2.png",
+    image: "/blog/t2.webp",
     content: `
 
 Você pode presumir que pessoas mais jovens digitam mais rápido — afinal, cresceram com tecnologia. Mas os dados contam uma história mais complexa, e os resultados podem genuinamente surpreendê-lo.
@@ -162,7 +162,7 @@ As médias geracionais fornecem um quadro de referência, mas sua pontuação in
     slug: "what-is-a-good-typing-speed",
     metaDescription: "Quer saber o que conta como um bom PPM? Conheça as velocidades médias de digitação por profissão e como melhorar a sua com prática direcionada.",
     publishDate: "Jan 9, 2026",
-    image: "/blog/t3.png",
+    image: "/blog/t3.webp",
     content: `
 
 A maioria das pessoas digita entre 40 e 60 palavras por minuto (PPM). Mas o que realmente conta como "bom" depende inteiramente do seu objetivo. Se você só escreve e-mails ocasionais, 40 PPM pode ser perfeitamente adequado. Se você trabalha em operações, suporte, entrada de dados, administração jurídica ou transcrição, sua velocidade e precisão afetam diretamente sua produção, sua confiança e suas opções de carreira.
@@ -249,7 +249,7 @@ Uma boa velocidade de digitação é a velocidade que permite produzir trabalho 
     metaDescription:
       "40 PPM é uma boa velocidade de digitação? Aqui está uma resposta honesta baseada em referências do setor, além de um plano claro para melhorar rapidamente.",
     publishDate: "Jan 11, 2026",
-    image: "/blog/t1.png",
+    image: "/blog/t1.webp",
     content: `
 
 A resposta curta: 40 PPM é a média. É suficiente para o uso diário do computador e muitas funções de escritório gerais. Mas fica abaixo do limite para a maioria dos trabalhos específicos de digitação — e a diferença entre onde você está e onde precisa estar é quase certamente menor do que parece.
@@ -325,7 +325,7 @@ A diferença entre 40 PPM e a faixa de 55–65 PPM que abre a maioria das funç�
     metaDescription:
       "Acha que digitar mais rápido é sempre melhor? A matemática diz o contrário. Veja por que a precisão supera a velocidade bruta — e como o PPM líquido realmente funciona.",
     publishDate: "Jan 13, 2026",
-    image: "/blog/t4.png",
+    image: "/blog/t4.webp",
     content: `
 
 Aqui está um fato que surpreende a maioria das pessoas: um digitador fazendo 80 PPM com 85% de precisão está produzindo menos texto utilizável por minuto do que um fazendo 55 PPM com 99% de precisão.
@@ -403,7 +403,7 @@ O PPM líquido é o que os empregadores medem e o que determina a produtividade 
     metaDescription:
       "Digitação por toque vs caça e bicada — qual método é realmente mais rápido? Comparamos ambos honestamente, incluindo os limites máximos de velocidade e como mudar de método.",
     publishDate: "Jan 29, 2026",
-    image: "/blog/touch-typing-vs-hunt-and-peck.png",
+    image: "/blog/touch-typing-vs-hunt-and-peck.webp",
     content: `
 
 Se você tem digitado com dois dedos a vida toda e está alcançando 50 PPM, pode se perguntar: vale a pena mudar para a datilografia? Você já parece estar bem. A resposta honesta é mais matizada do que a maioria das pessoas espera — e a diferença real entre os dois métodos vai muito além dos simples números de velocidade.
@@ -482,7 +482,7 @@ Se você digita profissionalmente, o método caça e pica tem um teto rígido qu
     metaDescription:
       "Muitos empregadores usam testes de digitação na contratação. Saiba o que medem, que pontuações esperam e como se preparar para o seu melhor desempenho.",
     publishDate: "Feb 4, 2026",
-    image: "/blog/t9.png",
+    image: "/blog/t9.webp",
     content: `
 
 Muitos candidatos a emprego são pegos de surpresa por um teste de digitação durante o processo de candidatura. Você preparou seu currículo, praticou suas respostas e pesquisou a empresa — e então um recrutador te envia um link para uma avaliação de digitação de 5 minutos. Aqui está tudo o que você precisa saber para entrar preparado e confiante.
@@ -564,7 +564,7 @@ Alguns testes também te penalizam por parar para se autocorrigir no meio do tes
     metaDescription:
       "Dos recordes de máquina de escrever em 1946 aos campeões modernos de velocidade no teclado: os 10 digitadores mais rápidos da história e o que os tornou excecionais.",
     publishDate: "Feb 2, 2026",
-    image: "/blog/t10.png",
+    image: "/blog/t10.webp",
     content: `
 
 Os digitadores mais rápidos da história fazem a maioria dos profissionais se sentir humildes. Quando alguém consegue digitar mais de 200 palavras por minuto — isso é mais rápido do que a maioria das pessoas fala — deixa de ser uma habilidade e se torna algo mais próximo de um superpoder. Mas o mais útil em estudar digitadores de elite não são os números em si. São os métodos, hábitos e modelos mentais que os levaram lá — muitos dos quais se aplicam igualmente a 60 PPM que a 200.
@@ -665,7 +665,7 @@ Você não precisa digitar a 200 PPM. Mas as técnicas que levam alguém de 0 a 
     metaDescription:
       "Empregos de introdução de dados exigem PPM específicos. O que os empregadores esperam em 2026, como se preparar e como um certificado fortalece a sua candidatura.",
     publishDate: "Jan 31, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 
 A entrada de dados é uma das categorias de emprego remoto de nível inicial mais acessíveis — e uma das mais competitivas. Em 2026, os empregadores recebem dezenas a centenas de candidaturas para cada vaga aberta, e a velocidade de digitação é uma das poucas habilidades que podem verificar objetivamente antes de uma entrevista. Entender exatamente o que esperam ajudará você a preparar suas habilidades e sua candidatura de forma eficaz.
@@ -743,7 +743,7 @@ Enviar um certificado de digitação com sua candidatura de entrada de dados tem
     metaDescription:
       "Onde a sua velocidade de digitação se posiciona globalmente? Use esta tabela completa de percentis para ver exatamente como se compara com outros digitadores.",
     publishDate: "Feb 6, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 
 Conhecer o seu PPM é útil. Saber onde essa velocidade te coloca entre todos os digitadores do mundo é genuinamente motivador — especialmente quando você percebe como o top 25% é alcançável com algumas semanas de prática focada.
@@ -824,7 +824,7 @@ Faça um teste cronometrado gratuito agora mesmo para encontrar seu PPM exato e 
     metaDescription:
       "Quer saber quanto tempo leva para aprender digitacao ao toque? Aqui esta um cronograma honesto e realista - do iniciante total a velocidade profissional - com base na pratica diaria.",
     publishDate: "Feb 8, 2026",
-    image: "/blog/t13.png",
+    image: "/blog/t13.webp",
     content: `
 
 A resposta honesta: a maioria das pessoas consegue aprender os fundamentos da datilografia em 2–4 semanas e alcançar velocidade profissional em 2–3 meses de prática diária. Mas o cronograma depende muito do ponto de partida, da consistência da prática e se você está corrigindo velhos hábitos ou construindo do zero.
@@ -907,7 +907,7 @@ O valor de um certificado verificado está precisamente em refletir uma mediçã
     metaDescription:
       "Deve incluir a velocidade de digitação no currículo? Sim — se fizer certo. Como redigir, onde colocar e como um certificado torna a informação credível.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/t14.png",
+    image: "/blog/t14.webp",
     content: `
 A velocidade de digitação é uma habilidade profissional legítima que vale a pena colocar no currículo — mas apenas se você fizer isso corretamente. Bem feito, sinaliza eficiência, profissionalismo e prontidão para funções que dependem de produção escrita. Mal feito, parece enchimento. Aqui está o guia definitivo.
 
@@ -1015,7 +1015,7 @@ Se você listar velocidade de digitação no seu currículo, assuma que será so
     metaDescription:
       "Dá mesmo para ganhar a digitar em casa? Sim — aqui estão 9 trabalhos remotos legítimos em 2026 com valores reais e como começar.",
     publishDate: "Feb 12, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 Você realmente pode ser pago para digitar em casa? Sim — e em 2026 o mercado de trabalho de digitação remota é maior do que nunca. Aqui estão 9 empregos legítimos de digitação em casa com taxas de pagamento reais, requisitos de PPM honestos e exatamente como começar com cada um.
 
@@ -1143,7 +1143,7 @@ Nas nove funções, o padrão é o mesmo: quanto mais rápido e preciso você fo
     metaDescription:
       "A transcrição médica exige velocidade e precisão específicas. O que precisa em 2026 e como se preparar para esta carreira.",
     publishDate: "Feb 14, 2026",
-    image: "/blog/t15.png",
+    image: "/blog/t15.webp",
     content: `
 A transcrição médica é uma das carreiras de digitação remota mais bem remuneradas disponíveis — mas vem com requisitos específicos que vão muito além das PPM brutas. Este campo exige um nível de precisão que a maioria dos empregos de digitação não requer, porque os documentos que você produz passam a fazer parte dos registros médicos permanentes dos pacientes. Um erro num arquivo de paciente não é apenas um erro de digitação. Pode afetar o diagnóstico, o tratamento e as decisões clínicas.
 
@@ -1228,7 +1228,7 @@ O caminho para a transcrição médica requer mais investimento inicial do que o
     metaDescription:
       "Quer subir de 40 a 70 PPM? Eis um plano semana a semana com prática diária e marcos claros.",
     publishDate: "Feb 16, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 Passar de 40 PPM para 70 PPM não é questão de talento. É questão de estrutura. A maioria dos digitadores que estagna em 40–45 PPM não falta habilidade — falta um plano específico. Eles praticam aleatoriamente, repetem os mesmos exercícios e se perguntam por que a velocidade não avança.
 
@@ -1332,7 +1332,7 @@ Mantenha um registro simples — data, PPM, precisão — para cada teste cronom
     metaDescription:
       "A candidatar-se a um cargo de atendimento ao cliente? Eis a velocidade de digitação exacta para chat ao vivo, suporte por email e outros cargos em 2026.",
     publishDate: "Feb 18, 2026",
-    image: "/blog/t17.png",
+    image: "/blog/t17.webp",
     content: `
 Atendimento ao cliente é uma das maiores categorias de trabalho remoto, e a velocidade de digitação é um requisito fundamental — especialmente para funções de chat ao vivo onde os clientes estão esperando sua resposta em tempo real. Ao contrário da maioria dos empregos onde digitar é apenas uma das muitas tarefas, o trabalho de atendimento ao cliente é construído em torno da comunicação escrita. Sua velocidade de digitação afeta diretamente quantos clientes você pode ajudar, quanto tempo eles esperam e se saem satisfeitos.
 
@@ -1415,7 +1415,7 @@ Quase todos os empregadores de atendimento ao cliente exigem um teste de digita�
     metaDescription:
       "Os dactilógrafos jurídicos e os taquígrafos judiciais trabalham com o registo escrito dos processos legais — mas as carreiras diferem significativamente em salário, formação e requisitos de digitação.",
     publishDate: "Feb 20, 2026",
-    image: "/blog/t18.png",
+    image: "/blog/t18.webp",
     content: `
 Se procura uma carreira no direito assente em digitação rápida, tem normalmente duas rotas: **dactilógrafo ou transcritor jurídico** e **taquígrafo judicial**. Ambas têm procura, podem pagar bem e valorizam velocidade e precisão — mas **não são equivalentes**. A resposta curta a «qual paga mais?» costuma ser: **taquígrafo judicial no topo salarial**, porque certificação, responsabilidade em tempo real e estenografia são difíceis de substituir. Transcrição jurídica pode dar **rendimentos muito sólidos** com **entrada muito mais rápida** e **grande flexibilidade remota**, sobretudo com especialização.
 
@@ -1528,7 +1528,7 @@ Em ambos os casos, uma **prova verificável** de velocidade e precisão ajuda. A
     metaDescription:
       "Vale mesmo a pena obter um certificado de digitação? Analisamos o que dizem os empregadores, quais os sectores que mais o valorizam e como utilizá-lo com eficácia.",
     publishDate: "Feb 22, 2026",
-    image: "/blog/t19.png",
+    image: "/blog/t19.webp",
     content: `
 Se vai investir tempo a treinar digitação, a pergunta importante não é se o certificado "fica bonito" no CV, mas se ele ajuda mesmo a avançar no processo de recrutamento.
 
@@ -1693,7 +1693,7 @@ Não substitui experiência, julgamento nem comunicação. Mas pode acelerar fil
     metaDescription:
       "Testei 5 dos sites de teste de digitação mais populares em 2026. Aqui está uma comparação honesta de funcionalidades, precisão e qual deles realmente vale o seu tempo.",
     publishDate: "Feb 24, 2026",
-    image: "/blog/t20.png",
+    image: "/blog/t20.webp",
     content: `
 Nem todos os sites de teste de digitação são iguais. Passei tempo em cinco das plataformas mais populares para lhe dar uma comparação honesta lado a lado — para que possa investir o seu tempo de prática onde realmente compensa.
 
@@ -1753,7 +1753,7 @@ Se o seu objectivo é entretenimento e competição de velocidade, Monkeytype e 
     metaDescription:
       "As ferramentas de IA prometem melhorar tudo — mas podem realmente fazê-lo digitar mais rápido? Testámos ferramentas de digitação assistidas por IA e partilhamos os resultados.",
     publishDate: "Mar 13, 2026",
-    image: "/blog/t22.png",
+    image: "/blog/t22.webp",
     content: `
 Em 2026, existe uma ferramenta de IA para quase todas as necessidades de desenvolvimento de competências. A melhoria da digitação não é exceção. Mas alguma delas funciona realmente — e a IA pode torná-lo um melhor digitador?
 
@@ -1796,7 +1796,7 @@ O caminho mais eficaz para uma melhor digitação em 2026 é o mesmo de 1986: li
     metaDescription:
       "Digitar a 100 PPM é um marco que a maioria nunca alcança — mas é mais alcançável do que parece. Eis como se sente e o caminho exato para lá chegar.",
     publishDate: "Mar 20, 2026",
-    image: "/blog/t23.png",
+    image: "/blog/t23.webp",
     content: `
 Cem palavras por minuto. Para a maioria dos digitadores, soa como um nível de elite reservado para fanáticos de velocidade competitiva e estenógrafos profissionais. Mas para as pessoas que chegaram lá, a descrição mais comum é surpreendentemente simples: "Meus dedos finalmente acompanham meus pensamentos."
 
@@ -1875,7 +1875,7 @@ Mais importante ainda, uma vez que você construiu a memória muscular para digi
     metaDescription:
       "Digitação no telemóvel vs teclado — qual é realmente mais rápida? Comparamos velocidades médias, precisão e produtividade para descobrir qual método vence em 2026.",
     publishDate: "Apr 3, 2026",
-    image: "/blog/t24.png",
+    image: "/blog/t24.webp",
     content: `
 Em 2026, bilhões de pessoas digitam mais em seus telefones do que em teclados. A Geração Z em particular cresceu digitando com os polegares — muitos conseguem redigir uma mensagem por deslizamento mais rápido do que encontram a tecla certa num teclado. E ainda assim, para a maioria das tarefas profissionais, digitar no teclado ainda vence por larga margem.
 
@@ -1954,7 +1954,7 @@ O telefone é um dispositivo de entrada conveniente para comunicação em rajada
     metaDescription:
       "O seu teclado afeta a sua velocidade de digitação? Sim — significativamente. Aqui estão os melhores teclados para digitar rápido em 2026, classificados por desempenho e valor.",
     publishDate: "Apr 10, 2026",
-    image: "/blog/t25.png",
+    image: "/blog/t25.webp",
     content: `
 
 Sua técnica importa mais do que seu teclado. Mas uma vez que sua técnica está sólida, seu teclado pode impactar significativamente sua velocidade, conforto e precisão — e o teclado errado pode te frear silenciosamente sem que você perceba. Este guia explica exatamente o que procurar e quais teclados valem seu dinheiro em 2026.
@@ -2052,7 +2052,7 @@ Para digitadores iniciantes e intermediários, a resposta honesta é: não muito
     metaDescription:
       "PPM bruto e PPM líquido não são a mesma coisa. Aqui está o que é PPM líquido, como é calculado e por que é o único número que os empregadores se importam.",
     publishDate: "Jan 27, 2026",
-    image: "/blog/t8.png",
+    image: "/blog/t8.webp",
     content: `
 
 Quando a maioria das pessoas fala sobre sua velocidade de digitação, cita seu PPM bruto — o número bruto de palavras que digitou por minuto. Mas os empregadores, os testes de digitação, as certificações profissionais e as plataformas competitivas quase sempre usam uma métrica diferente: PPM líquido. Entender a diferença entre os dois, e por que o PPM líquido é o que realmente importa, é essencial se você quer avaliar com precisão e melhorar significativamente sua digitação.
@@ -2128,7 +2128,7 @@ O objetivo não é apenas digitar rápido. É digitar rápido e com precisão. Q
     metaDescription:
       "Enfrente seu próximo teste de digitação em entrevista preparado e confiante. Este plano estruturado de 2 semanas melhora a velocidade, a precisão e a calma sob pressão.",
     publishDate: "Feb 3, 2026",
-    image: "/blog/prepare-for-typing-test-job-interview.png",
+    image: "/blog/prepare-for-typing-test-job-interview.webp",
     content: `
 
 Se você está se candidatando a cargos de entrada de dados, suporte administrativo, atendimento ao cliente, assistente jurídico ou transcrição, um teste de digitação é provavelmente parte do processo de entrevista. Para muitos candidatos, esta etapa parece estressante porque o desempenho é medido ao vivo, em tempo real, sob pressão. A boa notícia é que os testes de digitação são altamente treináveis — e com um plano de preparação estruturado de duas semanas, a maioria das pessoas pode melhorar significativamente tanto sua pontuação quanto sua compostura no dia do teste.
@@ -2222,7 +2222,7 @@ Para processos de contratação remota em particular, um certificado verificado 
     metaDescription:
       "Uma história real sobre como um certificado de digitação verificado fez a diferença entre nenhum retorno e três solicitações de entrevista em duas semanas.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/typing-certificate-helped-land-remote-job.png",
+    image: "/blog/t7.webp",
     content: `
 
 Há seis meses, eu estava me candidatando a vagas remotas de entrada de dados e não recebia nenhum retorno. Meu currículo era sólido — formatação limpa, experiência relevante, sem lacunas. Minhas cartas de apresentação eram adaptadas para cada vaga. Eu me candidatava consistentemente, pelo menos cinco posições por semana. Mas competia contra centenas de candidatos por cada oferta e não tinha nada que me diferenciasse de verdade.
@@ -2292,7 +2292,7 @@ Se você está se candidatando a vagas remotas que exigem algum nível de veloci
     metaDescription:
       "Um certificado de digitação transforma uma afirmação comum em evidência verificada. Saiba como obter um no Typingverified e como usá-lo efetivamente em suas candidaturas.",
     publishDate: "Jan 21, 2026",
-    image: "/blog/how-to-earn-typing-certificate.png",
+    image: "/blog/how-to-earn-typing-certificate.webp",
     content: `
 
 Um certificado de digitação é um documento prático de comprovação de habilidade. Ele mostra a empregadores, clientes ou programas de formação que você consegue digitar em uma velocidade verificada com um nível de precisão verificado. Em um mercado de trabalho competitivo — especialmente para vagas remotas onde centenas de candidatos concorrem pela mesma posição — essa simples prova pode ajudar sua candidatura a se destacar mais rápido do que qualquer afirmação genérica de "digitador rápido" em um currículo.
@@ -2376,7 +2376,7 @@ Se você está pronto para obter o seu, o caminho é simples: estabeleça sua li
     metaDescription:
       "Procurando trabalhos home office que correspondam às suas habilidades de digitação? Aqui estão 10 empregos remotos em 2026 que exigem digitação rápida e precisa — e como se qualificar.",
     publishDate: "Jan 19, 2026",
-    image: "/blog/t6.png",
+    image: "/blog/t6.webp",
     content: `
 
 Se você consegue digitar rápido e com precisão, tem uma habilidade comercializável que está em alta demanda agora. Empregadores remotos em múltiplos setores estão contratando ativamente para funções de digitação intensiva — e muitas delas não exigem um diploma, anos de experiência ou treinamento especializado para começar.
@@ -2468,7 +2468,7 @@ Se você ainda não está no limiar de PPM para a função que deseja, a diferen
     metaDescription:
       "Me comprometi com um desafio de velocidade de digitação de 30 dias. Aqui está meu registro honesto de progresso, o que funcionou, o que não funcionou e quanto meu PPM realmente melhorou.",
     publishDate: "Jan 17, 2026",
-    image: "/blog/t5.png",
+    image: "/blog/t5.webp",
     content: `
 
 Eu tinha um problema. Havia digitado todos os dias por anos — e-mails, relatórios, mensagens — e não tinha ideia de quão rápido eu realmente era. Eu assumia que era razoável. Estava errado.
@@ -2553,7 +2553,7 @@ A diferença entre onde a maioria das pessoas está e onde elas pensam que estã
     metaDescription:
       "Procurando frases de prática de digitação que realmente melhoram sua velocidade? Aqui estão 30 frases cuidadosamente escolhidas focadas em precisão, velocidade e padrões comuns de palavras.",
     publishDate: "Apr 17, 2026",
-    image: "/blog/t26.png",
+    image: "/blog/t26.webp",
     content: `
 
 Nem todos os textos de prática são igualmente úteis. Geradores de palavras aleatórias desenvolvem familiaridade básica com os dedos, mas não replicam os padrões que te deixam mais lento na digitação real. Frases de prática direcionadas — escolhidas por combinações específicas de letras, estruturas de palavras comuns e cobertura das fileiras do teclado — desenvolvem a velocidade muito mais eficientemente porque exercem pressão exatamente nos pontos onde a maioria dos digitadores perde tempo.
@@ -2663,7 +2663,7 @@ Cole cada frase em um editor de texto e a digite repetidamente até conseguir at
     metaDescription:
       "A dor no pulso por digitar é evitável. Aprenda as causas reais e as soluções de configuração, técnica e alongamento que realmente funcionam.",
     publishDate: "Apr 24, 2026",
-    image: "/blog/t27.png",
+    image: "/blog/t27.webp",
     content: `
 
 A dor no pulso por digitar é um daqueles problemas que aparece gradualmente e de repente se torna impossível de ignorar. Um dia você nota uma dor surda após uma sessão longa. Algumas semanas depois ela está lá toda manhã. Alguns meses depois, está afetando seu trabalho.
@@ -2735,7 +2735,7 @@ Não tente digitar apesar de sintomas nervosos persistentes. Lesões por compres
     metaDescription:
       "Você pode estar praticando errado. Esses 5 hábitos de digitação comuns limitam silenciosamente sua velocidade e precisão — e a maioria dos digitadores não sabe.",
     publishDate: "Mar 6, 2026",
-    image: "/blog/t21.png",
+    image: "/blog/t21.webp",
     content: `
 
 Você pode estar praticando errado. Esses 5 hábitos de digitação comuns estão limitando silenciosamente sua velocidade e precisão — e a maioria dos digitadores nem sabe que os tem.
@@ -2812,7 +2812,7 @@ Nenhuma dessas correções requer mais tempo. Requer melhor tempo. Vinte minutos
     metaDescription:
       "Tudo o que voce precisa para aprender digitacao ao toque em 2026, da primeira pratica na linha base ate conquistar um certificado profissional.",
     publishDate: "Apr 28, 2026",
-    image: "/blog/t28.png",
+    image: "/blog/t28.webp",
     content: `
 
 Se voce nunca aprendeu a digitar corretamente, este guia e para voce. Se voce digita ha anos com maus habitos, este e o reset que estava adiando.

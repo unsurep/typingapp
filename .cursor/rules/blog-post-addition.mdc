@@ -16,7 +16,7 @@ Append a `BlogPost` object at the end of the array (before `];`):
   slug: "article-slug",
   metaDescription: "Clean meta description.",
   publishDate: "Feb 20, 2026",
-  image: "/blog/tXX.png",
+  image: "/blog/tXX.webp",
   content: `...full markdown body...`,
 }
 ```
@@ -55,7 +55,8 @@ fr: {
 
 ## Images
 - Live in `public/blog/` — confirm the file exists with Glob before using it
-- Format: `/blog/tXX.png`
+- Format: `/blog/tXX.webp` (WebP). Keep the source near its displayed size; do not commit multi-megabyte PNGs
+- Use the same `image` path in every locale
 
 ## Verification
 Always run `npm run build` at the end and confirm it passes with no TypeScript errors.

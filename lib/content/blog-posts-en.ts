@@ -6,7 +6,7 @@ export const blogPostsEn: BlogPost[] = [  {
     metaDescription:
       "The global average typing speed is lower than most people expect. Here's where you rank by profession, age group, and experience level in 2026.",
     publishDate: "Jan 5, 2026",
-    image: "/blog/what-is-a-good-typing-speed.png",
+    image: "/blog/what-is-a-good-typing-speed.webp",
     content: `
 
 Most people assume they type at an average speed or above. Most people are wrong.
@@ -100,7 +100,7 @@ It is not a talent gap. It is a practice gap.
     metaDescription:
       "Which generation types the fastest? The answer might surprise you. Here's the complete breakdown of average typing speed by age group in 2026.",
     publishDate: "Jan 7, 2026",
-    image: "/blog/t2.png",
+    image: "/blog/t2.webp",
     content: `
 
 You might assume that younger people type faster — they grew up with technology, after all. But the data tells a more complicated story, and the results might genuinely surprise you.
@@ -172,7 +172,7 @@ The more useful question is not where your generation ranks, but where you rank 
     slug: "what-is-a-good-typing-speed",
     metaDescription: "Wondering what counts as a good WPM? Learn the average typing speeds by profession and how to improve yours with targeted practice.",
     publishDate: "Jan 9, 2026",
-    image: "/blog/t3.png",
+    image: "/blog/t3.webp",
     content: `
 
 Most people type somewhere between 40 and 60 words per minute (WPM). But what actually counts as "good" depends entirely on your goal. If you only write occasional emails, 40 WPM can be perfectly adequate. If you work in operations, support, data entry, legal admin, or transcription, your speed and accuracy directly affect your output, your confidence, and your career options.
@@ -267,7 +267,7 @@ The fastest path to that target is not more practice — it is better practice: 
     metaDescription:
       "Is 40 WPM a good typing speed? Here's an honest answer based on industry benchmarks, plus a clear plan for improving quickly.",
     publishDate: "Jan 11, 2026",
-    image: "/blog/t1.png",
+    image: "/blog/t1.webp",
     content: `
 
 The short answer: 40 WPM is average. It is good enough for everyday computer use and many general office roles. But it falls below the threshold for most typing-specific jobs — and the gap between where you are and where you need to be is almost certainly smaller than it feels.
@@ -343,7 +343,7 @@ The gap between 40 WPM and the 55–65 WPM range that unlocks most remote and ad
     metaDescription:
       "Think typing faster is always better? The math says otherwise. Here's why accuracy beats raw speed — and how net WPM actually works.",
     publishDate: "Jan 13, 2026",
-    image: "/blog/t4.png",
+    image: "/blog/t4.webp",
     content: `
 
 Here is a fact that surprises most people: a typist doing 80 WPM with 85% accuracy is producing less usable text per minute than one doing 55 WPM with 99% accuracy.
@@ -421,7 +421,7 @@ Net WPM is what employers measure and what determines real-world productivity. A
     metaDescription:
       "Touch typing vs hunt-and-peck — which method is actually faster? We compare both honestly, including maximum speed ceilings and how to switch methods.",
     publishDate: "Jan 29, 2026",
-    image: "/blog/touch-typing-vs-hunt-and-peck.png",
+    image: "/blog/touch-typing-vs-hunt-and-peck.webp",
     content: `
 
 If you have been typing with two fingers your whole life and hitting 50 WPM, you might wonder: is it even worth switching to touch typing? You already seem to be doing fine. The honest answer is more nuanced than most people expect — and the real difference between the two methods goes far beyond raw speed numbers.
@@ -499,7 +499,7 @@ If you type professionally, hunt-and-peck has a hard ceiling that touch typing d
     metaDescription:
       "You might be practicing wrong. These 5 common typing habits are silently limiting your speed and accuracy — and most typists don't even know they're doing them.",
     publishDate: "Mar 6, 2026",
-    image: "/blog/t21.png",
+    image: "/blog/t21.webp",
     content: `
 
 You might be practicing wrong. These 5 common typing habits are silently limiting your speed and accuracy — and most typists don't even know they're doing them.
@@ -617,7 +617,7 @@ Most typists can make meaningful progress within a few weeks once practice becom
     metaDescription:
       "I committed to a 30-day typing speed challenge. Here's my honest progress log, what worked, what didn't, and how much my WPM actually improved.",
     publishDate: "Jan 17, 2026",
-    image: "/blog/t5.png",
+    image: "/blog/t5.webp",
     content: `
 
 I had a problem. I had been typing every single day for years — emails, reports, messages — and I had no idea how fast I actually was. I assumed I was decent. I was wrong.
@@ -701,7 +701,7 @@ The gap between where most people are and where they think they are is usually 1
     metaDescription:
       "Looking for work-from-home jobs that match your typing skills? Here are 10 remote jobs in 2026 that require fast, accurate typing — and how to qualify.",
     publishDate: "Jan 19, 2026",
-    image: "/blog/t6.png",
+    image: "/blog/t6.webp",
     content: `
 
 If you can type fast and accurately, you have a marketable skill that is in high demand right now. Remote employers across multiple industries are actively hiring for typing-intensive roles — and many of them do not require a degree, years of experience, or specialized training to get started.
@@ -790,7 +790,7 @@ If you are not yet at the WPM threshold for the role you want, the gap is almost
     slug: "how-to-earn-typing-certificate",
     metaDescription: "A typing certificate can strengthen your resume and prove your skills to employers. Here's how to earn one and where it helps most.",
     publishDate: "Jan 21, 2026",
-    image: "/blog/how-to-earn-typing-certificate.png",
+    image: "/blog/how-to-earn-typing-certificate.webp",
     content: `
 
 A typing certificate is a practical proof-of-skill document. It shows employers, clients, or training programs that you can type at a verified speed with a verified level of accuracy. In a competitive job market — particularly for remote roles where hundreds of candidates apply for the same position — that simple proof can help your application stand out faster than a generic "fast typist" claim on a resume ever could.
@@ -873,7 +873,7 @@ If you are ready to earn yours, the path is straightforward: establish your base
     metaDescription:
       "One job seeker shares how earning a typing certificate changed their application results. A real story about skill, confidence, and getting hired remotely.",
     publishDate: "Jan 23, 2026",
-    image: "/blog/t7.png",
+    image: "/blog/t7.webp",
     content: `
 
 Six months ago, I was applying for remote data entry roles and getting no callbacks. My resume was solid — clean formatting, relevant experience, no gaps. My cover letters were tailored to each role. I was applying consistently, at least five positions a week. But I was competing against hundreds of applicants for every listing, and I had nothing that genuinely set me apart.
@@ -940,7 +940,7 @@ If you are applying for remote roles that require any level of typing speed and 
     slug: "prepare-for-typing-test-job-interview",
     metaDescription: "Many employers require a typing test during hiring. Here's how to prepare, what to expect, and how to stay calm on the day.",
     publishDate: "Jan 25, 2026",
-    image: "/blog/prepare-for-typing-test-job-interview.png",
+    image: "/blog/prepare-for-typing-test-job-interview.webp",
     content: `
 
 If you are applying for data entry, admin support, customer service, legal assistant, or transcription roles, a typing test is likely part of the interview process. For many candidates, this step feels stressful because performance is measured live, in real time, under pressure. The good news is that typing tests are highly trainable — and with a structured two-week preparation plan, most people can meaningfully improve both their score and their composure on test day.
@@ -1040,7 +1040,7 @@ If you are actively applying for roles that require typing speed, earning a cert
     metaDescription:
       "Gross WPM and net WPM are not the same thing. Here's what net WPM is, how it's calculated, and why it's the only number employers care about.",
     publishDate: "Jan 27, 2026",
-    image: "/blog/t8.png",
+    image: "/blog/t8.webp",
     content: `
 
 When most people talk about their typing speed, they quote their gross WPM — the raw number of words they typed per minute. But employers, typing tests, professional certifications, and competitive platforms almost always use a different metric: net WPM. Understanding the difference between the two, and why net WPM is what actually matters, is essential if you want to accurately assess and meaningfully improve your typing.
@@ -1123,7 +1123,7 @@ The goal is not just to type fast. It is to type fast and accurately. When both 
     metaDescription:
       "Many employers use typing tests during hiring. Here's exactly what they measure, what scores they expect, and how to prepare so you perform your best.",
     publishDate: "Feb 4, 2026",
-    image: "/blog/t9.png",
+    image: "/blog/t9.webp",
     content: `
 
 Many job seekers are caught off guard by a typing test during the application process. You have prepared your resume, practiced your answers, and researched the company — and then a recruiter sends you a link to a 5-minute typing assessment. Here is everything you need to know to walk in prepared and confident.
@@ -1210,7 +1210,7 @@ Do not panic, and do not ignore it. Here is what to do:
     metaDescription:
       "From typewriter records set in 1946 to modern keyboard speed champions - here are the 10 fastest typists in history and what made them exceptional.",
     publishDate: "Feb 2, 2026",
-    image: "/blog/t10.png",
+    image: "/blog/t10.webp",
     content: `
 
 The fastest typists in history make most professionals feel humble. When someone can type over 200 words per minute — that is faster than most people speak — it stops being a skill and starts being something closer to a superpower. But what is most useful about studying elite typists is not the numbers themselves. It is the methods, habits, and mental models that got them there — many of which apply just as much at 60 WPM as at 200.
@@ -1311,7 +1311,7 @@ You do not need to type 200 WPM. But the techniques that take someone from 0 to 
     metaDescription:
       "Data entry jobs have specific WPM requirements. Here's what employers expect in 2026, how to prepare, and how a certificate can strengthen your application.",
     publishDate: "Jan 31, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 
 Data entry is one of the most accessible entry-level remote job categories — and one of the most competitive. Employers in 2026 receive dozens to hundreds of applicants for every open position, and typing speed is one of the few skills they can verify objectively before an interview. Understanding exactly what they expect will help you prepare your skills and your application effectively.
@@ -1393,7 +1393,7 @@ If you are applying to multiple data entry positions, earning a certificate at o
     metaDescription:
       "Where does your typing speed rank globally? Use this full typing speed percentile chart to see exactly how you compare to other typists.",
     publishDate: "Feb 6, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 
 Knowing your WPM is useful. Knowing where that WPM places you among all typists worldwide is genuinely motivating — especially when you realize how achievable the top 25% actually is with a few weeks of focused practice.
@@ -1475,7 +1475,7 @@ Take a free timed test right now to find your exact WPM and see exactly where yo
     metaDescription:
       "Wondering how long touch typing takes to learn? Here's an honest, realistic timeline — from total beginner to professional speed — based on daily practice.",
     publishDate: "Feb 8, 2026",
-    image: "/blog/t13.png",
+    image: "/blog/t13.webp",
     content: `
 
 The honest answer: most people can learn the basics of touch typing in 2–4 weeks and reach professional speed within 2–3 months of daily practice. But the timeline depends heavily on what you are starting with, how consistently you practice, and whether you are correcting old habits or building from scratch.
@@ -1559,7 +1559,7 @@ Once you reach a professional speed that you can reproduce consistently, earning
     metaDescription:
       "Should you list typing speed on your resume? Yes — if you do it right. Here's exactly how to phrase it, where to put it, and how a certificate makes it credible.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/t14.png",
+    image: "/blog/t14.webp",
     content: `
 Typing speed is a legitimate professional skill worth listing on a resume — but only if you list it correctly. Done right, it signals efficiency, professionalism, and readiness for roles that depend on written output. Done wrong, it looks like padding. Here is the definitive guide on how to do it right.
 
@@ -1670,7 +1670,7 @@ If you list typing speed on your resume, assume you will be asked to demonstrate
     metaDescription:
       "Can you really get paid to type from home? Yes — here are 9 legitimate work-from-home typing jobs in 2026 with real pay rates and how to get started.",
     publishDate: "Feb 12, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 Can you really get paid to type from home? Yes — and in 2026 the market for remote typing work is larger than it has ever been. Here are 9 legitimate work-from-home typing jobs with real pay rates, honest WPM requirements, and exactly how to get started with each one.
 
@@ -1800,7 +1800,7 @@ Across all nine roles, the pattern is the same: the faster and more accurate you
     metaDescription:
       "Medical transcription has specific typing speed and accuracy requirements. Here's what you need in 2026 and how to prepare for a career in medical transcription.",
     publishDate: "Feb 14, 2026",
-    image: "/blog/t15.png",
+    image: "/blog/t15.webp",
     content: `
 Medical transcription is one of the higher-paying remote typing careers available — but it comes with specific requirements that go well beyond raw WPM. This field demands precision at a level that most typing jobs don't, because the documents you produce become part of permanent patient medical records. An error in a patient file isn't just a typo. It can affect diagnosis, treatment, and clinical decisions.
 
@@ -1890,7 +1890,7 @@ The path into medical transcription requires more upfront investment than genera
     metaDescription:
       "Want to improve your typing speed from 40 WPM to 70 WPM? Here's a structured, week-by-week plan that works — with daily practice times and clear milestones.",
     publishDate: "Feb 16, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 Going from 40 WPM to 70 WPM is not a matter of talent. It is a matter of structure. Most typists who plateau at 40–45 WPM aren't lacking ability — they're lacking a specific plan. They practice randomly, repeat the same drills, and wonder why their speed doesn't move.
 
@@ -1996,7 +1996,7 @@ Keep a simple log — date, WPM, accuracy — for every timed test you take. Loo
     metaDescription:
       "Applying for a customer service role? Here's the exact typing speed you need for chat support, email support, and other customer-facing positions in 2026.",
     publishDate: "Feb 18, 2026",
-    image: "/blog/t17.png",
+    image: "/blog/t17.webp",
     content: `
 Customer service is one of the largest categories of remote work, and typing speed is a core requirement — especially for live chat roles where customers are waiting in real time for your response. Unlike most jobs where typing is just one of many tasks, customer service work is built around written communication. Your typing speed directly affects how many customers you can help, how long they wait, and whether they leave satisfied.
 
@@ -2085,7 +2085,7 @@ Almost every customer service employer — from large BPO companies to small sta
     metaDescription:
       "Legal typists and court reporters both work with the written record of legal proceedings — but the careers differ significantly in pay, training, and typing requirements.",
     publishDate: "Feb 20, 2026",
-    image: "/blog/t18.png",
+    image: "/blog/t18.webp",
     content: `
 If you are interested in a typing career in the legal field, you have two distinct paths: legal typist (often overlapping with legal transcription work) and court reporter. Both are in demand, both can pay well, and both reward fast, accurate text production — but they are not interchangeable. The short answer to "which pays more?" is usually **court reporting at the top end**, because certification, real-time responsibility, and stenographic skill are harder to replace. Legal typing and transcription can still be an excellent income with a **much faster entry** and **strong remote flexibility**, especially if you specialize.
 
@@ -2194,7 +2194,7 @@ Either way, verified speed and accuracy helps you stand out when firms compare c
     metaDescription:
       "Is earning a typing certificate actually worth the effort? We look at what employers say, which industries value it most, and how to use a certificate effectively.",
     publishDate: "Feb 22, 2026",
-    image: "/blog/t19.png",
+    image: "/blog/t19.webp",
     content: `
 If you are investing real time into typing practice, this is the question that matters: is a typing certificate actually useful in hiring, or is it just another badge nobody reads?
 
@@ -2347,7 +2347,7 @@ It will not replace experience, communication skills, or domain knowledge. But i
     metaDescription:
       "I tested 5 of the most popular typing test sites in 2026. Here's an honest comparison of features, accuracy, and which one is actually worth your time.",
     publishDate: "Feb 24, 2026",
-    image: "/blog/t20.png",
+    image: "/blog/t20.webp",
     content: `
 Not all typing test sites are equal. Some are built for casual fun. Some are built for serious skill development. Some look great but measure the wrong things. I spent time on five of the most popular platforms to give you an honest, side-by-side comparison — so you can spend your practice time where it actually pays off.
 
@@ -2502,7 +2502,7 @@ If your goal is to build a verifiable professional skill — something you can p
     metaDescription:
       "AI tools promise to improve everything — but can they actually make you type faster? We tested AI-assisted typing tools and share what the data says.",
     publishDate: "Mar 13, 2026",
-    image: "/blog/t22.png",
+    image: "/blog/t22.webp",
     content: `
 In 2026, there is an AI tool for almost every skill-building need. Typing improvement is no exception. Adaptive platforms, AI feedback engines, voice dictation, and autocorrect systems all promise to help you produce text faster and more accurately. But do any of them actually make you a better typist — or are some of them quietly making you worse?
 
@@ -2607,7 +2607,7 @@ The most effective path to better typing in 2026 is the same as it was in 1986: 
     metaDescription:
       "Typing at 100 WPM is a milestone most people never reach — but it's more achievable than it sounds. Here's what it feels like and the exact path to get there.",
     publishDate: "Mar 20, 2026",
-    image: "/blog/t23.png",
+    image: "/blog/t23.webp",
     content: `
 One hundred words per minute. For most typists, it sounds like an elite level reserved for competitive speed demons and professional stenographers. But for the people who have reached it, the most common description is surprisingly simple: "My fingers finally keep up with my thoughts."
 
@@ -2722,7 +2722,7 @@ More importantly, once you've built the muscle memory to type at 100 WPM, the sk
     metaDescription:
       "Phone typing vs keyboard typing — which is actually faster? We compare average speeds, accuracy, and productivity to find out which method wins in 2026.",
     publishDate: "Apr 3, 2026",
-    image: "/blog/t24.png",
+    image: "/blog/t24.webp",
     content: `
 In 2026, billions of people type more on their phones than on keyboards. Gen Z in particular grew up thumb-typing — many of them can swipe out a message faster than they can find the right key on a keyboard. And yet, for most professional tasks, keyboard typing still wins by a wide margin.
 
@@ -2837,7 +2837,7 @@ The phone is a convenient input device for short-burst communication. The keyboa
     metaDescription:
       "Does your keyboard affect your typing speed? Yes — significantly. Here are the best keyboards for fast typing in 2026, ranked by performance and value.",
     publishDate: "Apr 10, 2026",
-    image: "/blog/t25.png",
+    image: "/blog/t25.webp",
     content: `
 
 Your technique matters more than your keyboard. But once your technique is solid, your keyboard can meaningfully impact your speed, comfort, and accuracy — and the wrong keyboard can quietly hold you back without you realizing it. This guide breaks down exactly what to look for and which keyboards are worth your money in 2026.
@@ -2971,7 +2971,7 @@ The most important thing you can do for your typing speed is practice consistent
     metaDescription:
       "Looking for typing practice sentences that actually improve your speed? Here are 30 carefully chosen sentences targeting accuracy, speed, and common word patterns.",
     publishDate: "Apr 17, 2026",
-    image: "/blog/t26.png",
+    image: "/blog/t26.webp",
     content: `
 
 Not all practice text is equally useful. Random word generators build basic finger familiarity, but they do not replicate the patterns that slow you down in real typing. Targeted practice sentences — chosen for specific letter combinations, common word structures, and keyboard row coverage — build speed far more efficiently because they put stress on exactly the spots where most typists lose time.
@@ -3083,7 +3083,7 @@ Track your errors by category: if you are consistently missing punctuation, spen
     metaDescription:
       "Wrist pain from typing is preventable. Learn the real causes of typing-related wrist pain and the setup, technique, and stretching fixes that actually work.",
     publishDate: "Apr 24, 2026",
-    image: "/blog/t27.png",
+    image: "/blog/t27.webp",
     content: `
 
 Wrist pain from typing is one of those problems that creeps up slowly and then suddenly becomes impossible to ignore. One day you notice a dull ache after a long session. A few weeks later it is there every morning. A few months after that, it is affecting your work.
@@ -3161,7 +3161,7 @@ For the large majority of typists who have discomfort but no nerve symptoms, con
     metaDescription:
       "Everything you need to know about learning touch typing in 2026, from your first home-row practice to earning a professional typing certificate.",
     publishDate: "Apr 28, 2026",
-    image: "/blog/t28.png",
+    image: "/blog/t28.webp",
     content: `
 
 If you have never learned to type properly, this is the guide you need. If you have been typing for years using two fingers and peeking at the keyboard, this is the reset you have been putting off. Touch typing is one of the highest-return skills you can develop as a professional. It takes two to three months to learn correctly, costs nothing, and will save you hundreds of hours every year for the rest of your working life.

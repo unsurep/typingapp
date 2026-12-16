@@ -33,6 +33,7 @@ export default function BlogCard({ post, index }: { post: BlogPost; index: numbe
               src={post.image}
               alt={post.title}
               fill
+              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 400px, 256px"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />

@@ -6,7 +6,7 @@ export const blogPostsDe: BlogPost[] = [  {
     metaDescription:
       "Die weltweite durchschnittliche Schreibgeschwindigkeit ist niedriger, als die meisten erwarten. Hier siehst du, wo du nach Beruf, Altersgruppe und Erfahrungsstand im Jahr 2026 stehst.",
     publishDate: "Jan 5, 2026",
-    image: "/blog/what-is-a-good-typing-speed.png",
+    image: "/blog/what-is-a-good-typing-speed.webp",
     content: `
 
 Die meisten Menschen gehen davon aus, dass sie durchschnittlich oder überdurchschnittlich schnell tippen. Die meisten liegen falsch.
@@ -96,7 +96,7 @@ Es ist keine Talentlücke. Es ist eine Übungslücke.
     metaDescription:
       "Welche Generation tippt am schnellsten? Die Antwort könnte dich überraschen. Hier ist die vollständige Aufschlüsselung der durchschnittlichen Schreibgeschwindigkeit nach Altersgruppe im Jahr 2026.",
     publishDate: "Jan 7, 2026",
-    image: "/blog/t2.png",
+    image: "/blog/t2.webp",
     content: `
 
 Vielleicht gehen Sie davon aus, dass jüngere Menschen schneller tippen — sie sind schließlich mit Technologie aufgewachsen. Aber die Daten erzählen eine komplexere Geschichte, und die Ergebnisse könnten Sie wirklich überraschen.
@@ -162,7 +162,7 @@ Generationsdurchschnittswerte geben Ihnen einen Bezugsrahmen, aber Ihre individu
     slug: "what-is-a-good-typing-speed",
     metaDescription: "Du fragst dich, was als gutes WPM gilt? Erfahre die durchschnittlichen Schreibgeschwindigkeiten nach Beruf und wie du deine mit gezieltem Üben verbesserst.",
     publishDate: "Jan 9, 2026",
-    image: "/blog/t3.png",
+    image: "/blog/t3.webp",
     content: `
 
 Die meisten Menschen tippen irgendwo zwischen 40 und 60 Wörtern pro Minute (WPM). Aber was tatsächlich als "gut" gilt, hängt vollständig von deinem Ziel ab. Wenn du nur gelegentlich E-Mails schreibst, kann 40 WPM vollkommen ausreichend sein. Wenn du in Bereichen wie Verwaltung, Support, Dateneingabe, Rechtsassistenz oder Transkription arbeitest, beeinflussen deine Geschwindigkeit und Genauigkeit direkt deine Produktivität, dein Selbstvertrauen und deine Karrieremöglichkeiten.
@@ -249,7 +249,7 @@ Eine gute Tippgeschwindigkeit ist die Geschwindigkeit, mit der du genaue Arbeit 
     metaDescription:
       "Sind 40 WPM eine gute Schreibgeschwindigkeit? Hier ist eine ehrliche Antwort basierend auf Branchenvergleichswerten, plus ein klarer Plan, um dich schnell zu verbessern.",
     publishDate: "Jan 11, 2026",
-    image: "/blog/t1.png",
+    image: "/blog/t1.webp",
     content: `
 
 Die kurze Antwort: 40 WPM ist durchschnittlich. Es reicht für den alltäglichen Computergebrauch und viele allgemeine Bürotätigkeiten. Aber es liegt unter dem Schwellenwert für die meisten tippspezifischen Jobs — und die Lücke zwischen deinem aktuellen Stand und dem, wo du sein musst, ist fast sicher kleiner als sie sich anfühlt.
@@ -325,7 +325,7 @@ Die Lücke zwischen 40 WPM und dem Bereich von 55–65 WPM, der die meisten Remo
     metaDescription:
       "Du denkst, schneller tippen ist immer besser? Die Mathematik sagt etwas anderes. Hier erfährst du, warum Genauigkeit die reine Geschwindigkeit schlägt — und wie Netto-WPM wirklich funktioniert.",
     publishDate: "Jan 13, 2026",
-    image: "/blog/t4.png",
+    image: "/blog/t4.webp",
     content: `
 
 Hier ist eine Tatsache, die die meisten Menschen überrascht: Ein Tipper mit 80 WPM und 85% Genauigkeit produziert pro Minute weniger nutzbaren Text als einer mit 55 WPM und 99% Genauigkeit.
@@ -403,7 +403,7 @@ Netto-WPM ist das, was Arbeitgeber messen und was die reale Produktivität besti
     metaDescription:
       "Touch-Typing vs. Hunt-and-Peck — welche Methode ist wirklich schneller? Wir vergleichen beide ehrlich, einschließlich maximaler Geschwindigkeitsobergrenzen und wie man die Methoden wechselt.",
     publishDate: "Jan 29, 2026",
-    image: "/blog/touch-typing-vs-hunt-and-peck.png",
+    image: "/blog/touch-typing-vs-hunt-and-peck.webp",
     content: `
 
 Wenn du dein ganzes Leben lang mit zwei Fingern getippt hast und 50 WPM erreichst, fragst du dich vielleicht: Lohnt es sich überhaupt, auf Zehnfingertippen umzusteigen? Du scheinst schon ganz gut zu sein. Die ehrliche Antwort ist nuancierter als die meisten Menschen erwarten — und der wirkliche Unterschied zwischen den beiden Methoden geht weit über bloße Geschwindigkeitszahlen hinaus.
@@ -482,7 +482,7 @@ Wenn du professionell tippst, hat Zwei-Finger-Tippen eine harte Obergrenze, die 
     metaDescription:
       "Viele Arbeitgeber nutzen Tipp-Tests in der Einstellung. Hier erfahren Sie, was gemessen wird, welche Werte erwartet werden und wie Sie sich optimal vorbereiten.",
     publishDate: "Feb 4, 2026",
-    image: "/blog/t9.png",
+    image: "/blog/t9.webp",
     content: `
 
 Viele Jobsuchende werden von einem Tipptest während des Bewerbungsprozesses überrascht. Du hast deinen Lebenslauf vorbereitet, deine Antworten geübt und das Unternehmen recherchiert — und dann schickt dir ein Recruiter einen Link zu einer 5-minütigen Tippbewertung. Hier ist alles, was du wissen musst, um vorbereitet und zuversichtlich hineinzugehen.
@@ -560,7 +560,7 @@ Das hat eine wichtige Konsequenz: Wenn du mit 60 WPM tippst, aber 8 Fehler unkor
     metaDescription:
       "Von Schreibmaschinenrekorden 1946 bis zu modernen Tastatur-Champions: die 10 schnellsten Tipper der Geschichte und was sie auszeichnete.",
     publishDate: "Feb 2, 2026",
-    image: "/blog/t10.png",
+    image: "/blog/t10.webp",
     content: `
 
 Die schnellsten Tipper der Geschichte lassen die meisten Profis bescheiden wirken. Wenn jemand über 200 Wörter pro Minute tippen kann — das ist schneller als die meisten Menschen sprechen — hört es auf, eine Fähigkeit zu sein und wird eher zu einer Art Superkraft. Aber das Nützlichste daran, Elite-Tipper zu studieren, sind nicht die Zahlen selbst. Es sind die Methoden, Gewohnheiten und mentalen Modelle, die sie dorthin gebracht haben — viele davon gelten genauso bei 60 WPM wie bei 200.
@@ -661,7 +661,7 @@ Du brauchst keine 200 WPM zu tippen. Aber die Techniken, die jemanden von 0 auf 
     metaDescription:
       "Datenerfassungsjobs haben konkrete WPM-Anforderungen. Das erwarten Arbeitgeber 2026, wie Sie sich vorbereiten und wie ein Zertifikat Ihre Bewerbung stärkt.",
     publishDate: "Jan 31, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 
 Dateneingabe ist eine der zugänglichsten Einstiegskategorien für Remote-Jobs — und eine der wettbewerbsintensivsten. Arbeitgeber erhalten 2026 Dutzende bis Hunderte von Bewerbungen für jede offene Stelle, und Tippgeschwindigkeit ist eine der wenigen Fähigkeiten, die sie vor einem Vorstellungsgespräch objektiv überprüfen können. Zu verstehen, was sie erwarten, hilft dir, deine Fähigkeiten und deine Bewerbung effektiv vorzubereiten.
@@ -739,7 +739,7 @@ Das Einreichen eines Tipp-Zertifikats mit deiner Dateneingabe-Bewerbung dient zw
     metaDescription:
       "Wo steht Ihre Tippgeschwindigkeit weltweit? Nutzen Sie diese vollständige Tippgeschwindigkeit-Perzentil-Tabelle, um genau zu sehen, wie Sie im Vergleich zu anderen abschneiden.",
     publishDate: "Feb 6, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 
 Deine WPM zu kennen ist nützlich. Zu wissen, wo diese WPM dich unter allen Tippern weltweit platziert, ist wirklich motivierend — besonders wenn du erkennst, wie erreichbar die Top 25% mit ein paar Wochen gezielter Übung tatsächlich sind.
@@ -820,7 +820,7 @@ Mach jetzt einen kostenlosen Zeittest, um deine genaue WPM zu finden und zu sehe
     metaDescription:
       "Sie fragen sich, wie lange es dauert, Touch-Typing zu lernen? Hier ist eine ehrliche, realistische Zeitleiste - vom absoluten Anfang bis zur professionellen Geschwindigkeit - basierend auf taeglicher Uebung.",
     publishDate: "Feb 8, 2026",
-    image: "/blog/t13.png",
+    image: "/blog/t13.webp",
     content: `
 
 Die ehrliche Antwort: Die meisten Menschen können die Grundlagen des Zehnfingertippens in 2–4 Wochen erlernen und innerhalb von 2–3 Monaten täglicher Übung eine professionelle Geschwindigkeit erreichen. Aber der Zeitplan hängt stark davon ab, womit du anfängst, wie konsequent du übst und ob du alte Gewohnheiten korrigierst oder von Grund auf neu aufbaust.
@@ -903,7 +903,7 @@ Der Wert eines verifizierten Zertifikats liegt genau darin, dass es eine geteste
     metaDescription:
       "Sollten Sie die Tippgeschwindigkeit im Lebenslauf nennen? Ja — wenn Sie es richtig machen. Formulierung, Platzierung und Glaubwürdigkeit durch ein Zertifikat.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/t14.png",
+    image: "/blog/t14.webp",
     content: `
 Tippgeschwindigkeit ist eine legitime professionelle Fähigkeit, die es wert ist, im Lebenslauf aufgeführt zu werden — aber nur, wenn du es richtig machst. Richtig gemacht signalisiert es Effizienz, Professionalität und Bereitschaft für Rollen, die von schriftlichem Output abhängen. Falsch gemacht sieht es wie Füllmaterial aus. Hier ist der definitive Leitfaden.
 
@@ -1011,7 +1011,7 @@ Wenn du Tippgeschwindigkeit in deinem Lebenslauf aufführst, gehe davon aus, das
     metaDescription:
       "Kann man wirklich von zu Hause fürs Tippen bezahlt werden? Ja — hier sind 9 legitime Remote-Jobs 2026 mit echten Sätzen und Einstiegstipps.",
     publishDate: "Feb 12, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 Kann man wirklich von zu Hause aus fürs Tippen bezahlt werden? Ja — und 2026 ist der Markt für Remote-Tipp-Arbeit größer denn je. Hier sind 9 legitime Work-from-Home-Tippjobs mit echten Gehaltsangaben, ehrlichen WPM-Anforderungen und genau wie du mit jedem einzelnen anfängst.
 
@@ -1139,7 +1139,7 @@ Bei allen neun Rollen ist das Muster dasselbe: Je schneller und genauer du bist,
     metaDescription:
       "Medizinische Transkription stellt klare Anforderungen an Geschwindigkeit und Genauigkeit. Was 2026 zählt und wie Sie sich vorbereiten.",
     publishDate: "Feb 14, 2026",
-    image: "/blog/t15.png",
+    image: "/blog/t15.webp",
     content: `
 Medizinische Transkription ist eine der besser bezahlten Remote-Tipp-Karrieren — aber sie stellt spezifische Anforderungen, die weit über reine WPM hinausgehen. Dieses Feld erfordert ein Präzisionsniveau, das die meisten Tippjobs nicht verlangen, weil die Dokumente, die du erstellst, Teil dauerhafter medizinischer Patientenakten werden. Ein Fehler in einer Patientenakte ist nicht nur ein Tippfehler. Er kann Diagnose, Behandlung und klinische Entscheidungen beeinflussen.
 
@@ -1225,7 +1225,7 @@ Der Weg in die medizinische Transkription erfordert mehr Vorabinvestitionen als 
     metaDescription:
       "Von 40 auf 70 WPM? Hier ist ein strukturierter Wochenplan mit täglicher Übungszeit und klaren Meilensteinen.",
     publishDate: "Feb 16, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 Von 40 WPM auf 70 WPM zu kommen, ist keine Frage des Talents. Es ist eine Frage der Struktur. Die meisten Tipper, die bei 40–45 WPM stagnieren, mangelt es nicht an Fähigkeiten — ihnen fehlt ein spezifischer Plan. Sie üben zufällig, wiederholen dieselben Übungen und fragen sich, warum ihre Geschwindigkeit sich nicht bewegt.
 
@@ -1329,7 +1329,7 @@ Führe ein einfaches Protokoll — Datum, WPM, Genauigkeit — für jeden Zeitte
     metaDescription:
       "Bewerben Sie sich auf eine Kundenservice-Stelle? Hier ist die genaue Tippgeschwindigkeit, die Sie für Chat-Support, E-Mail-Support und andere Positionen 2026 benötigen.",
     publishDate: "Feb 18, 2026",
-    image: "/blog/t17.png",
+    image: "/blog/t17.webp",
     content: `
 Kundendienst ist eine der größten Kategorien von Remote-Arbeit, und Tippgeschwindigkeit ist eine Kernanforderung — insbesondere für Live-Chat-Rollen, bei denen Kunden in Echtzeit auf deine Antwort warten. Im Gegensatz zu den meisten Jobs, bei denen Tippen nur eine von vielen Aufgaben ist, basiert Kundendienstarbeit auf schriftlicher Kommunikation. Deine Tippgeschwindigkeit beeinflusst direkt, wie vielen Kunden du helfen kannst, wie lange sie warten und ob sie zufrieden gehen.
 
@@ -1412,7 +1412,7 @@ Fast jeder Kundendienstarbeitgeber erfordert einen Tipptest als Teil des Bewerbu
     metaDescription:
       "Rechtliche Schreiber und Gerichtsreporter arbeiten beide mit dem schriftlichen Protokoll von Gerichtsverfahren — doch die Karrieren unterscheiden sich erheblich in Gehalt, Ausbildung und Tippanforderungen.",
     publishDate: "Feb 20, 2026",
-    image: "/blog/t18.png",
+    image: "/blog/t18.webp",
     content: `
 Wenn Sie eine Tipp-Karriere im Rechtsbereich erwägen, haben Sie typischerweise zwei Wege: den **rechtlichen Schreiber** (oft mit Rechtstranskription überschneidend) und den **Gerichtsreporter**. Beide sind gesucht, beide können gut bezahlen und beide belohnen schnelle, genaue Textarbeit — aber sie sind **nicht austauschbar**. Die kurze Antwort auf "Was zahlt mehr?" lautet meist: **Gerichtsreporter an der Spitze**, weil Zertifizierung, Echtzeit-Verantwortung und Stenografie-Kompetenz schwer zu ersetzen sind. Rechtliches Tippen und Transkription können trotzdem ein starkes Einkommen mit **viel schnellerem Einstieg** und **starker Remote-Flexibilität** bieten — vor allem mit Spezialisierung.
 
@@ -1535,7 +1535,7 @@ In beiden Fällen helfen **nachweisbare** Geschwindigkeit und Genauigkeit. Bauen
     metaDescription:
       "Lohnt es sich wirklich, ein Tipp-Zertifikat zu erwerben? Wir schauen uns an, was Arbeitgeber sagen, welche Branchen es am meisten schätzen und wie man es effektiv einsetzt.",
     publishDate: "Feb 22, 2026",
-    image: "/blog/t19.png",
+    image: "/blog/t19.webp",
     content: `
 Wenn Sie Zeit in Tipptraining investieren, ist die entscheidende Frage nicht, ob ein Zertifikat "nett" ist, sondern ob es Ihnen im echten Bewerbungsprozess wirklich hilft.
 
@@ -1698,7 +1698,7 @@ Es ersetzt weder Erfahrung noch Fachwissen oder Kommunikation. Aber es kann Scre
     metaDescription:
       "Ich habe 5 der beliebtesten Tipp-Test-Seiten in 2026 getestet. Hier ist ein ehrlicher Vergleich von Funktionen, Genauigkeit und welche Seite wirklich Ihre Zeit wert ist.",
     publishDate: "Feb 24, 2026",
-    image: "/blog/t20.png",
+    image: "/blog/t20.webp",
     content: `
 Nicht alle Tipp-Test-Seiten sind gleich. Ich habe Zeit auf fünf der beliebtesten Plattformen verbracht, um Ihnen einen ehrlichen Seite-an-Seite-Vergleich zu geben — damit Sie Ihre Übungszeit dort verbringen können, wo sie sich wirklich auszahlt.
 
@@ -1758,7 +1758,7 @@ Wenn Ihr Ziel Unterhaltung und Geschwindigkeitswettbewerb ist, sind Monkeytype u
     metaDescription:
       "KI-Tools versprechen, alles zu verbessern — aber können sie Sie wirklich schneller tippen lassen? Wir haben KI-gestützte Tipp-Tools getestet und teilen die Ergebnisse.",
     publishDate: "Mar 13, 2026",
-    image: "/blog/t22.png",
+    image: "/blog/t22.webp",
     content: `
 Im Jahr 2026 gibt es ein KI-Tool für fast jeden Bedarf an Kompetenzentwicklung. Die Verbesserung des Tippens ist keine Ausnahme. Aber funktioniert eines davon wirklich — und könnte KI Sie zu einem besseren Schreibkraft machen?
 
@@ -1801,7 +1801,7 @@ Der effektivste Weg zu besserem Tippen im Jahr 2026 ist derselbe wie 1986: struk
     metaDescription:
       "100 WPM zu tippen ist ein Meilenstein, den die meisten nie erreichen — aber er ist erreichbarer als es klingt. So fühlt es sich an und der genaue Weg dorthin.",
     publishDate: "Mar 20, 2026",
-    image: "/blog/t23.png",
+    image: "/blog/t23.webp",
     content: `
 Einhundert Wörter pro Minute. Für die meisten Tipper klingt das wie ein Elitelevel, das nur kompetitiven Geschwindigkeitsfanatikern und professionellen Stenografen vorbehalten ist. Aber für die Menschen, die es erreicht haben, ist die häufigste Beschreibung überraschend einfach: „Meine Finger halten endlich mit meinen Gedanken Schritt."
 
@@ -1880,7 +1880,7 @@ Noch wichtiger: Sobald du das Muskelgedächtnis für 100 WPM aufgebaut hast, ver
     metaDescription:
       "Handy-Tippen vs. Tastatur-Tippen — was ist wirklich schneller? Wir vergleichen durchschnittliche Geschwindigkeiten, Genauigkeit und Produktivität, um herauszufinden, welche Methode 2026 gewinnt.",
     publishDate: "Apr 3, 2026",
-    image: "/blog/t24.png",
+    image: "/blog/t24.webp",
     content: `
 Im Jahr 2026 tippen Milliarden von Menschen mehr auf ihren Handys als auf Tastaturen. Gen Z ist damit aufgewachsen, mit den Daumen zu tippen — viele können eine Nachricht per Wischgeste schneller verfassen als sie die richtige Taste auf einer Tastatur finden. Und doch gewinnt das Tastaturtippen bei den meisten beruflichen Aufgaben mit großem Abstand.
 
@@ -1959,7 +1959,7 @@ Das Handy ist ein praktisches Eingabegerät für kurze Kommunikationsstöße. Di
     metaDescription:
       "Beeinflusst Ihre Tastatur Ihre Tippgeschwindigkeit? Ja — erheblich. Hier sind die besten Tastaturen für schnelles Tippen 2026, bewertet nach Leistung und Preis-Leistung.",
     publishDate: "Apr 10, 2026",
-    image: "/blog/t25.png",
+    image: "/blog/t25.webp",
     content: `
 
 Ihre Technik ist wichtiger als Ihre Tastatur. Aber sobald Ihre Technik solide ist, kann Ihre Tastatur Ihre Geschwindigkeit, Ihren Komfort und Ihre Genauigkeit spürbar beeinflussen — und die falsche Tastatur kann Sie unbemerkt zurückhalten. Dieser Leitfaden erklärt genau, worauf Sie achten sollten, und welche Tastaturen in 2026 ihr Geld wert sind.
@@ -2057,7 +2057,7 @@ Für Anfänger und mittlere Tipper ist die ehrliche Antwort: nicht viel. Technik
     metaDescription:
       "Brutto-WPM und Netto-WPM sind nicht dasselbe. Hier ist, was Netto-WPM ist, wie es berechnet wird und warum es die einzige Zahl ist, die Arbeitgeber interessiert.",
     publishDate: "Jan 27, 2026",
-    image: "/blog/t8.png",
+    image: "/blog/t8.webp",
     content: `
 
 Wenn die meisten Menschen über ihre Tippgeschwindigkeit sprechen, nennen sie ihre Brutto-WPM — die rohe Anzahl der Wörter, die sie pro Minute getippt haben. Aber Arbeitgeber, Tipptests, professionelle Zertifizierungen und Wettbewerbsplattformen verwenden fast immer eine andere Kennzahl: Netto-WPM. Den Unterschied zwischen den beiden zu verstehen — und warum Netto-WPM das ist, was wirklich zählt — ist entscheidend, wenn du dein Tippen genau einschätzen und sinnvoll verbessern möchtest.
@@ -2133,7 +2133,7 @@ Das Ziel ist nicht nur schnell zu tippen. Es ist schnell und genau zu tippen. We
     metaDescription:
       "Tritt deinem nächsten Vorstellungsgespräch-Tipptest vorbereitet und selbstbewusst entgegen. Dieser strukturierte 2-Wochen-Plan verbessert Geschwindigkeit, Genauigkeit und Ruhe unter Druck.",
     publishDate: "Feb 3, 2026",
-    image: "/blog/prepare-for-typing-test-job-interview.png",
+    image: "/blog/prepare-for-typing-test-job-interview.webp",
     content: `
 
 Wenn du dich für Dateneingabe, Verwaltungsunterstützung, Kundenservice, Rechtsassistenz oder Transkriptionsstellen bewirbst, ist ein Tipptest wahrscheinlich Teil des Vorstellungsgesprächs. Für viele Kandidaten fühlt sich dieser Schritt stressig an, weil die Leistung live und in Echtzeit unter Druck gemessen wird. Die gute Nachricht ist, dass Tipptests hochgradig trainierbar sind — und mit einem strukturierten Zweiwochenplan können die meisten Menschen sowohl ihr Ergebnis als auch ihre Fassung am Testtag deutlich verbessern.
@@ -2227,7 +2227,7 @@ Für Remote-Einstellungsprozesse kann ein verifiziertes Zertifikat den Live-Test
     metaDescription:
       "Eine echte Geschichte darüber, wie ein verifiziertes Tippzertifikat den Unterschied zwischen keinen Rückmeldungen und drei Vorstellungsgesprächsanfragen in zwei Wochen ausmachte.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/typing-certificate-helped-land-remote-job.png",
+    image: "/blog/t7.webp",
     content: `
 
 Vor sechs Monaten bewarb ich mich für Remote-Dateneingabestellen und bekam keine Rückmeldungen. Mein Lebenslauf war solide — saubere Formatierung, relevante Erfahrung, keine Lücken. Meine Anschreiben waren auf jede Stelle zugeschnitten. Ich bewarb mich konsequent, mindestens fünf Stellen pro Woche. Aber ich konkurrierte mit Hunderten von Bewerbern für jede Ausschreibung und hatte nichts, was mich wirklich abhob.
@@ -2295,7 +2295,7 @@ Wenn du dich für Remote-Stellen bewirbst, die eine bestimmte Tippgeschwindigkei
     metaDescription:
       "Ein Tippzertifikat verwandelt eine häufige Behauptung in verifizierten Beweis. Erfahre, wie du eines auf Typingverified erwirbst und wie du es in deinen Bewerbungen optimal einsetzt.",
     publishDate: "Jan 21, 2026",
-    image: "/blog/how-to-earn-typing-certificate.png",
+    image: "/blog/how-to-earn-typing-certificate.webp",
     content: `
 
 Ein Tippzertifikat ist ein praktisches Nachweis-Dokument. Es zeigt Arbeitgebern, Kunden oder Ausbildungsprogrammen, dass du mit einer verifizierten Geschwindigkeit und einer verifizierten Genauigkeit tippen kannst. In einem wettbewerbsintensiven Arbeitsmarkt — insbesondere bei Remote-Stellen, auf die Hunderte von Bewerbern konkurrieren — kann dieser einfache Nachweis deiner Bewerbung schneller zum Erfolg verhelfen als eine generische "schneller Tipper"-Behauptung im Lebenslauf.
@@ -2379,7 +2379,7 @@ Wenn du bereit bist, deins zu erwerben, ist der Weg einfach: Ermittle deinen Aus
     metaDescription:
       "Auf der Suche nach Home-Office-Jobs, die zu deinen Tippfähigkeiten passen? Hier sind 10 Remote-Jobs im Jahr 2026, die schnelles und präzises Tippen erfordern — und wie du dich qualifizierst.",
     publishDate: "Jan 19, 2026",
-    image: "/blog/t6.png",
+    image: "/blog/t6.webp",
     content: `
 
 Wenn du schnell und präzise tippen kannst, hast du eine marktfähige Fähigkeit, die gerade sehr gefragt ist. Arbeitgeber in mehreren Branchen stellen aktiv für tippintensive Remote-Stellen ein — und viele davon erfordern keinen Abschluss, jahrelange Erfahrung oder spezialisierte Ausbildung für den Einstieg.
@@ -2471,7 +2471,7 @@ Wenn du noch nicht bei dem WPM-Schwellenwert für die Stelle bist, die du möcht
     metaDescription:
       "Ich habe mich einem 30-tägigen Tippgeschwindigkeits-Challenge verpflichtet. Hier ist mein ehrliches Fortschrittsprotokoll, was funktioniert hat, was nicht – und wie viel sich mein WPM wirklich verbessert hat.",
     publishDate: "Jan 17, 2026",
-    image: "/blog/t5.png",
+    image: "/blog/t5.webp",
     content: `
 
 Ich hatte ein Problem. Ich hatte jahrelang jeden Tag getippt — E-Mails, Berichte, Nachrichten — und hatte keine Ahnung, wie schnell ich wirklich war. Ich ging davon aus, dass ich ganz ordentlich war. Ich lag falsch.
@@ -2556,7 +2556,7 @@ Die Lücke zwischen dem, wo die meisten Menschen sind, und wo sie denken, dass s
     metaDescription:
       "Suchst du Übungssätze zum Tippen, die deine Geschwindigkeit wirklich verbessern? Hier sind 30 sorgfältig ausgewählte Sätze, die auf Genauigkeit, Geschwindigkeit und häufige Wortmuster abzielen.",
     publishDate: "Apr 17, 2026",
-    image: "/blog/t26.png",
+    image: "/blog/t26.webp",
     content: `
 
 Nicht alle Übungstexte sind gleich nützlich. Zufällige Wortgeneratoren bauen grundlegende Fingervertrautheit auf, replizieren jedoch nicht die Muster, die Sie beim echten Tippen verlangsamen. Gezielte Übungssätze — ausgewählt für spezifische Buchstabenkombinationen, häufige Wortstrukturen und Tastaturreihenabdeckung — bauen die Geschwindigkeit weitaus effizienter auf, weil sie genau die Stellen belasten, an denen die meisten Tipper Zeit verlieren.
@@ -2666,7 +2666,7 @@ Fügen Sie jeden Satz in einen Texteditor ein und tippen Sie ihn wiederholt, bis
     metaDescription:
       "Handgelenkschmerzen durch Tippen sind vermeidbar. Erfahren Sie die wahren Ursachen und die Setup-, Technik- und Dehnübungs-Lösungen, die wirklich funktionieren.",
     publishDate: "Apr 24, 2026",
-    image: "/blog/t27.png",
+    image: "/blog/t27.webp",
     content: `
 
 Handgelenkschmerzen durch Tippen sind eines jener Probleme, die sich langsam einschleichen und dann plötzlich nicht mehr zu ignorieren sind. Eines Tages bemerkt man ein dumpfes Ziehen nach einer langen Sitzung. Ein paar Wochen später ist es jeden Morgen da. Ein paar Monate danach beeinträchtigt es die Arbeit.
@@ -2738,7 +2738,7 @@ Versuchen Sie nicht, mit anhaltenden Nervensymptomen weiterzutippen. Kompression
     metaDescription:
       "Vielleicht übst du falsch. Diese 5 häufigen Tippgewohnheiten begrenzen still deine Geschwindigkeit und Genauigkeit — und die meisten Tipper wissen es nicht.",
     publishDate: "Mar 6, 2026",
-    image: "/blog/t21.png",
+    image: "/blog/t21.webp",
     content: `
 
 Vielleicht übst du falsch. Diese 5 häufigen Tippgewohnheiten begrenzen still deine Geschwindigkeit und Genauigkeit — und die meisten Tipper wissen nicht einmal, dass sie sie haben.
@@ -2817,7 +2817,7 @@ Keine dieser Korrekturen erfordert mehr Zeit — sie erfordert bessere Zeit. Zwa
     metaDescription:
       "Alles, was du ueber Touch-Typing in 2026 wissen musst, von der ersten Uebung auf der Grundreihe bis zum professionellen Tippzertifikat.",
     publishDate: "Apr 28, 2026",
-    image: "/blog/t28.png",
+    image: "/blog/t28.webp",
     content: `
 
 Wenn du nie richtig tippen gelernt hast, ist das dein Leitfaden. Wenn du seit Jahren mit schlechten Gewohnheiten tippst, ist das der Neustart, den du aufgeschoben hast.
