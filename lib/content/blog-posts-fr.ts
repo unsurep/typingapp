@@ -6,7 +6,7 @@ export const blogPostsFr: BlogPost[] = [  {
     metaDescription:
       "La vitesse de frappe moyenne dans le monde est plus basse que ce que la plupart des gens pensent. Voici où vous vous situez selon votre profession, votre tranche d'âge et votre niveau d'expérience en 2026.",
     publishDate: "Jan 5, 2026",
-    image: "/blog/what-is-a-good-typing-speed.png",
+    image: "/blog/what-is-a-good-typing-speed.webp",
     content: `
 
 La plupart des gens supposent qu'ils tapent à une vitesse moyenne ou supérieure. La plupart ont tort.
@@ -96,7 +96,7 @@ Ce n'est pas un écart de talent. C'est un écart de pratique.
     metaDescription:
       "Quelle génération tape le plus vite ? La réponse pourrait vous surprendre. Voici le classement complet de la vitesse de frappe moyenne par tranche d'âge en 2026.",
     publishDate: "Jan 7, 2026",
-    image: "/blog/t2.png",
+    image: "/blog/t2.webp",
     content: `
 
 Vous pensez peut-être que les jeunes tapent plus vite — ils ont grandi avec la technologie, après tout. Mais les données racontent une histoire plus complexe, et les résultats pourraient vous surprendre genuinement.
@@ -162,7 +162,7 @@ Les moyennes générationnelles vous donnent un cadre de référence, mais votre
     slug: "what-is-a-good-typing-speed",
     metaDescription: "Vous vous demandez ce qui compte comme un bon MPM ? Découvrez les vitesses de frappe moyennes par profession et comment améliorer la vôtre grâce à une pratique ciblée.",
     publishDate: "Jan 9, 2026",
-    image: "/blog/t3.png",
+    image: "/blog/t3.webp",
     content: `
 
 La plupart des gens tapent entre 40 et 60 mots par minute (MPM). Mais ce qui compte vraiment comme « bon » dépend entièrement de votre objectif. Si vous n'écrivez que des e-mails occasionnels, 40 MPM peut être parfaitement suffisant. Si vous travaillez dans les opérations, le support, la saisie de données, l'administration juridique ou la transcription, votre vitesse et votre précision affectent directement votre productivité, votre confiance et vos options de carrière.
@@ -249,7 +249,7 @@ Une bonne vitesse de frappe est la vitesse qui vous permet de produire un travai
     metaDescription:
       "40 MPM est-il une bonne vitesse de frappe ? Voici une réponse honnête basée sur les repères du secteur, ainsi qu'un plan clair pour progresser rapidement.",
     publishDate: "Jan 11, 2026",
-    image: "/blog/t1.png",
+    image: "/blog/t1.webp",
     content: `
 
 La réponse courte : 40 MPM, c'est dans la moyenne. C'est suffisant pour une utilisation quotidienne de l'ordinateur et de nombreux rôles de bureau généraux. Mais cela tombe en dessous du seuil pour la plupart des emplois spécifiques à la frappe — et l'écart entre où vous en êtes et où vous devez être est presque certainement plus petit qu'il ne le semble.
@@ -325,7 +325,7 @@ L'écart entre 40 MPM et la plage de 55–65 MPM qui déverrouille la plupart de
     metaDescription:
       "Vous pensez que taper plus vite est toujours mieux ? Les calculs disent le contraire. Voici pourquoi la précision l'emporte sur la vitesse brute — et comment fonctionne réellement le MPM net.",
     publishDate: "Jan 13, 2026",
-    image: "/blog/t4.png",
+    image: "/blog/t4.webp",
     content: `
 
 Voici un fait qui surprend la plupart des gens : un dactylographe tapant à 80 MPM avec 85% de précision produit moins de texte utilisable par minute qu'un autre tapant à 55 MPM avec 99% de précision.
@@ -403,7 +403,7 @@ Le MPM net est ce que les employeurs mesurent et ce qui détermine la productivi
     metaDescription:
       "Frappe au toucher vs hunt-and-peck — quelle méthode est vraiment plus rapide ? Nous comparons les deux honnêtement, y compris les plafonds de vitesse maximaux et comment changer de méthode.",
     publishDate: "Jan 29, 2026",
-    image: "/blog/touch-typing-vs-hunt-and-peck.png",
+    image: "/blog/touch-typing-vs-hunt-and-peck.webp",
     content: `
 
 Si vous avez tapé avec deux doigts toute votre vie et atteignez 50 MPM, vous vous demandez peut-être : vaut-il vraiment la peine de passer à la dactylographie ? Vous semblez déjà vous en sortir. La réponse honnête est plus nuancée que la plupart des gens ne s'y attendent — et la vraie différence entre les deux méthodes va bien au-delà des simples chiffres de vitesse.
@@ -482,7 +482,7 @@ Si vous tapez professionnellement, la méthode chasse-et-picore a un plafond dur
     metaDescription:
       "De nombreux employeurs utilisent des tests de frappe lors du recrutement. Voici ce qu'ils mesurent vraiment, les scores attendus, et comment vous préparer pour donner le meilleur de vous-même.",
     publishDate: "Feb 4, 2026",
-    image: "/blog/t9.png",
+    image: "/blog/t9.webp",
     content: `
 
 De nombreux chercheurs d'emploi sont pris au dépourvu par un test de frappe pendant le processus de candidature. Vous avez préparé votre CV, pratiqué vos réponses et fait des recherches sur l'entreprise — et puis un recruteur vous envoie un lien vers une évaluation de frappe de 5 minutes. Voici tout ce que vous devez savoir pour entrer préparé et confiant.
@@ -564,7 +564,7 @@ Certains tests vous pénalisent également pour vous être arrêté pour vous au
     metaDescription:
       "Des records à la machine à écrire en 1946 aux champions modernes du clavier : les 10 dactylos les plus rapides de l'histoire et ce qui les rendait exceptionnels.",
     publishDate: "Feb 2, 2026",
-    image: "/blog/t10.png",
+    image: "/blog/t10.webp",
     content: `
 
 Les dactylographes les plus rapides de l'histoire font sentir humble la plupart des professionnels. Quand quelqu'un peut taper plus de 200 mots par minute — c'est plus vite que la plupart des gens ne parlent — cela cesse d'être une compétence et devient quelque chose qui ressemble davantage à un superpouvoir. Mais ce qui est le plus utile dans l'étude des dactylographes d'élite, ce ne sont pas les chiffres eux-mêmes. Ce sont les méthodes, les habitudes et les modèles mentaux qui les y ont menés — dont beaucoup s'appliquent tout autant à 60 MPM qu'à 200.
@@ -665,7 +665,7 @@ Vous n'avez pas besoin de taper à 200 MPM. Mais les techniques qui amènent que
     metaDescription:
       "Les emplois de saisie de données imposent des exigences de WPM précises. Ce qu'attendent les employeurs en 2026, comment vous préparer et comment un certificat renforce votre candidature.",
     publishDate: "Jan 31, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 
 La saisie de données est l'une des catégories d'emplois à distance de niveau débutant les plus accessibles — et l'une des plus compétitives. En 2026, les employeurs reçoivent des dizaines à des centaines de candidatures pour chaque poste ouvert, et la vitesse de frappe est l'une des rares compétences qu'ils peuvent vérifier objectivement avant un entretien. Comprendre exactement ce qu'ils attendent vous aidera à préparer vos compétences et votre candidature efficacement.
@@ -743,7 +743,7 @@ Soumettre un certificat de frappe avec votre candidature de saisie de données s
     metaDescription:
       "Où se situe votre vitesse de frappe au niveau mondial ? Utilisez ce tableau complet des percentiles pour voir exactement comment vous vous comparez aux autres dactylos.",
     publishDate: "Feb 6, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 
 Connaître votre MPM est utile. Savoir où ce MPM vous place parmi tous les dactylographes du monde est véritablement motivant — surtout quand vous réalisez à quel point le top 25% est atteignable avec quelques semaines de pratique ciblée.
@@ -824,7 +824,7 @@ Faites un test chronométré gratuit maintenant pour trouver votre MPM exact et 
     metaDescription:
       "Vous vous demandez combien de temps il faut pour apprendre la frappe au clavier ? Voici un calendrier honnete et realiste - du debutant complet a la vitesse professionnelle - base sur une pratique quotidienne.",
     publishDate: "Feb 8, 2026",
-    image: "/blog/t13.png",
+    image: "/blog/t13.webp",
     content: `
 
 La réponse honnête : la plupart des gens peuvent apprendre les bases de la dactylographie en 2–4 semaines et atteindre une vitesse professionnelle en 2–3 mois de pratique quotidienne. Mais le calendrier dépend fortement de votre point de départ, de la régularité de votre pratique et de si vous corrigez de vieilles habitudes ou construisez depuis zéro.
@@ -907,7 +907,7 @@ La valeur d'un certificat vérifié est précisément qu'il reflète une mesure 
     metaDescription:
       "Faut-il mentionner la vitesse de frappe sur un CV ? Oui — si vous le faites bien. Formulations, emplacement et crédibilité grâce à un certificat.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/t14.png",
+    image: "/blog/t14.webp",
     content: `
 La vitesse de frappe est une compétence professionnelle légitime qui mérite d'être mentionnée sur un CV — mais seulement si vous le faites correctement. Bien fait, cela signale efficacité, professionnalisme et préparation pour les rôles qui dépendent de la production écrite. Mal fait, cela ressemble à du remplissage. Voici le guide définitif.
 
@@ -1015,7 +1015,7 @@ Si vous listez la vitesse de frappe dans votre CV, assumez que vous serez invit�
     metaDescription:
       "Peut-on vraiment être payé pour taper depuis chez soi ? Oui — voici 9 emplois télétravail légitimes en 2026 avec salaires réels et comment démarrer.",
     publishDate: "Feb 12, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 Peut-on vraiment être payé pour taper depuis chez soi ? Oui — et en 2026, le marché du travail de frappe à distance est plus grand que jamais. Voici 9 emplois légitimes de frappe à domicile avec des taux de rémunération réels, des exigences de MPM honnêtes et exactement comment démarrer avec chacun.
 
@@ -1143,7 +1143,7 @@ Dans les neuf rôles, le schéma est le même : plus vous êtes rapide et préci
     metaDescription:
       "La transcription médicale impose des exigences précises de vitesse et de précision. Ce qu'il vous faut en 2026 et comment vous préparer à ce métier.",
     publishDate: "Feb 14, 2026",
-    image: "/blog/t15.png",
+    image: "/blog/t15.webp",
     content: `
 La transcription médicale est l'une des carrières de frappe à distance les mieux rémunérées disponibles — mais elle vient avec des exigences spécifiques qui vont bien au-delà des MPM bruts. Ce domaine exige un niveau de précision que la plupart des emplois de frappe ne demandent pas, car les documents que vous produisez font partie des dossiers médicaux permanents des patients. Une erreur dans le dossier d'un patient n'est pas qu'une faute de frappe. Elle peut affecter le diagnostic, le traitement et les décisions cliniques.
 
@@ -1228,7 +1228,7 @@ Le chemin vers la transcription médicale nécessite plus d'investissement initi
     metaDescription:
       "Vous voulez passer de 40 à 70 WPM ? Voici un plan structuré semaine par semaine — durées quotidiennes et jalons clairs.",
     publishDate: "Feb 16, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 Passer de 40 MPM à 70 MPM n'est pas une question de talent. C'est une question de structure. La plupart des dactylos qui plafonnent à 40–45 MPM ne manquent pas de capacité — ils manquent d'un plan spécifique. Ils pratiquent de manière aléatoire, répètent les mêmes exercices et se demandent pourquoi leur vitesse ne bouge pas.
 
@@ -1332,7 +1332,7 @@ Tenez un journal simple — date, MPM, précision — pour chaque test chronomé
     metaDescription:
       "Vous postulez à un poste de service client ? Voici la vitesse exacte requise pour le chat en direct, le support e-mail et d'autres rôles en 2026.",
     publishDate: "Feb 18, 2026",
-    image: "/blog/t17.png",
+    image: "/blog/t17.webp",
     content: `
 Le service client est l'une des plus grandes catégories de travail à distance, et la vitesse de frappe est une exigence fondamentale — surtout pour les rôles de chat en direct où les clients attendent votre réponse en temps réel. Contrairement à la plupart des emplois où la frappe n'est qu'une tâche parmi d'autres, le travail de service client est construit autour de la communication écrite. Votre vitesse de frappe affecte directement le nombre de clients que vous pouvez aider, le temps qu'ils attendent et s'ils repartent satisfaits.
 
@@ -1415,7 +1415,7 @@ Presque tous les employeurs de service client exigent un test de frappe dans le 
     metaDescription:
       "Les typistes juridiques et les sténographes judiciaires travaillent tous deux avec les écrits des procédures légales — mais les carrières diffèrent nettement en termes de salaire, de formation et de vitesse de frappe.",
     publishDate: "Feb 20, 2026",
-    image: "/blog/t18.png",
+    image: "/blog/t18.webp",
     content: `
 Si vous visez une carrière juridique fondée sur la saisie rapide, vous avez en pratique deux voies : **typiste ou transcripteur juridique** et **sténographe judiciaire**. Les deux sont demandés, peuvent être bien rémunérés et récompensent vitesse et précision — mais **ne sont pas équivalents**. La réponse courte à « lequel paie le plus ? » est en général : **le sténographe judiciaire au sommet du marché**, car la certification, la prise de notes en temps réel et la sténographie sont difficiles à remplacer. La transcription juridique peut toutefois offrir un **revenu très solide** avec une **entrée beaucoup plus rapide** et une **grande flexibilité en télétravail**, surtout avec une spécialisation.
 
@@ -1526,7 +1526,7 @@ Dans tous les cas, une **preuve vérifiable** de vitesse et de précision vous a
     metaDescription:
       "Obtenir un certificat de frappe en vaut-il vraiment la peine ? Voici ce que disent les employeurs, quels secteurs y attachent le plus d'importance et comment l'utiliser efficacement.",
     publishDate: "Feb 22, 2026",
-    image: "/blog/t19.png",
+    image: "/blog/t19.webp",
     content: `
 Si vous investissez du temps dans l'entraînement à la frappe, la vraie question n'est pas de savoir si un certificat "fait bien" sur le CV, mais s'il vous aide concrètement à franchir les étapes de recrutement.
 
@@ -1689,7 +1689,7 @@ Il ne remplace ni l'expérience, ni le jugement, ni la communication. Mais il pe
     metaDescription:
       "J'ai testé 5 des sites de test de frappe les plus populaires en 2026. Voici une comparaison honnête des fonctionnalités, de la précision et lequel vaut vraiment votre temps.",
     publishDate: "Feb 24, 2026",
-    image: "/blog/t20.png",
+    image: "/blog/t20.webp",
     content: `
 Tous les sites de test de frappe ne se valent pas. J'ai passé du temps sur cinq des plateformes les plus populaires pour vous offrir une comparaison honnête côte à côte — afin que vous puissiez consacrer votre temps de pratique là où cela en vaut vraiment la peine.
 
@@ -1749,7 +1749,7 @@ Si votre objectif est le divertissement et la compétition de vitesse, Monkeytyp
     metaDescription:
       "Les outils d'IA promettent d'améliorer tout — mais peuvent-ils vraiment vous faire taper plus vite ? Nous avons testé les outils de frappe assistés par l'IA et partageons les résultats.",
     publishDate: "Mar 13, 2026",
-    image: "/blog/t22.png",
+    image: "/blog/t22.webp",
     content: `
 En 2026, il existe un outil d'IA pour presque tous les besoins de développement de compétences. L'amélioration de la frappe ne fait pas exception. Mais est-ce que l'un d'entre eux fonctionne vraiment — et l'IA pourrait-elle faire de vous un meilleur dactylographe ?
 
@@ -1792,7 +1792,7 @@ Le chemin le plus efficace vers une meilleure frappe en 2026 est le même qu'en 
     metaDescription:
       "Taper à 100 MPM est un objectif que la plupart des gens n'atteignent jamais — mais c'est plus accessible qu'il n'y paraît. Voici ce que ça fait et le chemin exact pour y arriver.",
     publishDate: "Mar 20, 2026",
-    image: "/blog/t23.png",
+    image: "/blog/t23.webp",
     content: `
 Cent mots par minute. Pour la plupart des dactylos, cela semble être un niveau élite réservé aux fanatiques de la vitesse compétitive et aux sténographes professionnels. Mais pour les personnes qui l'ont atteint, la description la plus courante est étonnamment simple : « Mes doigts suivent enfin le rythme de mes pensées. »
 
@@ -1871,7 +1871,7 @@ Plus important encore, une fois que vous avez construit la mémoire musculaire p
     metaDescription:
       "Frappe sur téléphone vs frappe au clavier — lequel est vraiment plus rapide ? Nous comparons les vitesses moyennes, la précision et la productivité pour déterminer le gagnant en 2026.",
     publishDate: "Apr 3, 2026",
-    image: "/blog/t24.png",
+    image: "/blog/t24.webp",
     content: `
 En 2026, des milliards de personnes tapent davantage sur leur téléphone que sur un clavier. La génération Z en particulier a grandi en tapant avec les pouces — beaucoup peuvent rédiger un message par glissement plus vite qu'ils ne trouvent la bonne touche sur un clavier. Et pourtant, pour la plupart des tâches professionnelles, la saisie au clavier gagne encore largement.
 
@@ -1950,7 +1950,7 @@ Le téléphone est un dispositif de saisie pratique pour la communication en cou
     metaDescription:
       "Votre clavier affecte-t-il votre vitesse de frappe ? Oui — de manière significative. Voici les meilleurs claviers pour taper vite en 2026, classés par performance et rapport qualité-prix.",
     publishDate: "Apr 10, 2026",
-    image: "/blog/t25.png",
+    image: "/blog/t25.webp",
     content: `
 
 Votre technique compte plus que votre clavier. Mais une fois votre technique solide, votre clavier peut impacter significativement votre vitesse, votre confort et votre précision — et le mauvais clavier peut vous freiner silencieusement sans que vous le réalisiez. Ce guide explique exactement ce qu'il faut rechercher et quels claviers valent votre argent en 2026.
@@ -2048,7 +2048,7 @@ Pour les dactylographes débutants et intermédiaires, la réponse honnête est 
     metaDescription:
       "Le MPM brut et le MPM net ne sont pas la même chose. Voici ce qu'est le MPM net, comment il est calculé et pourquoi c'est le seul chiffre qui intéresse les employeurs.",
     publishDate: "Jan 27, 2026",
-    image: "/blog/t8.png",
+    image: "/blog/t8.webp",
     content: `
 
 Quand la plupart des gens parlent de leur vitesse de frappe, ils citent leur MPM brut — le nombre brut de mots tapés par minute. Mais les employeurs, les tests de frappe, les certifications professionnelles et les plateformes compétitives utilisent presque toujours une métrique différente : le MPM net. Comprendre la différence entre les deux, et pourquoi le MPM net est ce qui compte vraiment, est essentiel si vous voulez évaluer avec précision et améliorer significativement votre frappe.
@@ -2124,7 +2124,7 @@ Le but n'est pas juste de taper vite. C'est de taper vite et avec précision. Qu
     metaDescription:
       "Abordez votre prochain test de frappe en entretien préparé et confiant. Ce plan structuré de 2 semaines améliore la vitesse, la précision et le calme sous pression.",
     publishDate: "Feb 3, 2026",
-    image: "/blog/prepare-for-typing-test-job-interview.png",
+    image: "/blog/prepare-for-typing-test-job-interview.webp",
     content: `
 
 Si vous postulez à des postes de saisie de données, de soutien administratif, de service client, d'assistant juridique ou de transcription, un test de frappe fait probablement partie du processus d'entretien. Pour de nombreux candidats, cette étape est stressante car la performance est mesurée en direct, en temps réel, sous pression. La bonne nouvelle est que les tests de frappe sont hautement entraînables — et avec un plan de préparation structuré de deux semaines, la plupart des gens peuvent améliorer significativement leur score et leur calme le jour du test.
@@ -2218,7 +2218,7 @@ Pour les processus d'embauche à distance en particulier, un certificat vérifi�
     metaDescription:
       "Une vraie histoire sur la façon dont un certificat de frappe vérifié a fait la différence entre aucun retour et trois demandes d'entretien en deux semaines.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/typing-certificate-helped-land-remote-job.png",
+    image: "/blog/t7.webp",
     content: `
 
 Il y a six mois, je postulais à des postes de saisie de données à distance et je n'obtenais aucun retour. Mon CV était solide — une mise en forme propre, une expérience pertinente, sans lacunes. Mes lettres de motivation étaient adaptées à chaque poste. Je postulais régulièrement, au moins cinq positions par semaine. Mais je me retrouvais en concurrence avec des centaines de candidats pour chaque offre, et je n'avais rien qui me distingue vraiment.
@@ -2288,7 +2288,7 @@ Si vous postulez à des postes à distance qui nécessitent un certain niveau de
     metaDescription:
       "Un certificat de frappe transforme une affirmation courante en preuve vérifiée. Découvrez comment en obtenir un sur Typingverified et comment l'utiliser efficacement dans vos candidatures.",
     publishDate: "Jan 21, 2026",
-    image: "/blog/how-to-earn-typing-certificate.png",
+    image: "/blog/how-to-earn-typing-certificate.webp",
     content: `
 
 Un certificat de frappe est un document pratique de preuve de compétence. Il montre aux employeurs, clients ou programmes de formation que vous pouvez taper à une vitesse vérifiée avec un niveau de précision vérifié. Dans un marché de l'emploi compétitif — particulièrement pour les postes à distance où des centaines de candidats postulent pour la même offre — cette simple preuve peut aider votre candidature à se démarquer plus vite qu'une affirmation générique de "dactylographe rapide" sur un CV.
@@ -2372,7 +2372,7 @@ Si vous êtes prêt à obtenir le vôtre, le chemin est simple : établissez vot
     metaDescription:
       "Vous cherchez des emplois à domicile correspondant à vos compétences en frappe ? Voici 10 emplois à distance en 2026 qui nécessitent une frappe rapide et précise — et comment vous qualifier.",
     publishDate: "Jan 19, 2026",
-    image: "/blog/t6.png",
+    image: "/blog/t6.webp",
     content: `
 
 Si vous pouvez taper vite et avec précision, vous avez une compétence commercialisable qui est en forte demande en ce moment. Les employeurs à distance dans plusieurs secteurs recrutent activement pour des postes intensifs en frappe — et beaucoup d'entre eux ne nécessitent pas de diplôme, d'années d'expérience ou de formation spécialisée pour commencer.
@@ -2464,7 +2464,7 @@ Si vous n'êtes pas encore au seuil de MPM pour le poste que vous souhaitez, l'�
     metaDescription:
       "Je me suis engagé dans un défi de vitesse de frappe de 30 jours. Voici mon journal de progression honnête, ce qui a fonctionné, ce qui n'a pas fonctionné, et combien mon MPM s'est vraiment amélioré.",
     publishDate: "Jan 17, 2026",
-    image: "/blog/t5.png",
+    image: "/blog/t5.webp",
     content: `
 
 J'avais un problème. Je tapais tous les jours depuis des années — des e-mails, des rapports, des messages — et je n'avais aucune idée de ma vitesse réelle. Je supposais être correct. J'avais tort.
@@ -2549,7 +2549,7 @@ L'écart entre où se trouvent la plupart des gens et où ils pensent être est 
     metaDescription:
       "Vous cherchez des phrases d'entraînement à la frappe qui améliorent vraiment votre vitesse ? Voici 30 phrases soigneusement choisies qui ciblent la précision, la vitesse et les schémas de mots courants.",
     publishDate: "Apr 17, 2026",
-    image: "/blog/t26.png",
+    image: "/blog/t26.webp",
     content: `
 
 Tous les textes de pratique ne sont pas également utiles. Les générateurs de mots aléatoires développent une familiarité de base avec les doigts, mais ils ne reproduisent pas les patterns qui vous ralentissent dans la frappe réelle. Les phrases de pratique ciblées — choisies pour des combinaisons de lettres spécifiques, des structures de mots courants et une couverture des rangées du clavier — développent la vitesse bien plus efficacement car elles exercent une pression exactement là où la plupart des dactylographes perdent du temps.
@@ -2659,7 +2659,7 @@ Collez chaque phrase dans un éditeur de texte et tapez-la à plusieurs reprises
     metaDescription:
       "La douleur au poignet due à la frappe est évitable. Découvrez les vraies causes et les solutions de configuration, technique et étirements qui fonctionnent vraiment.",
     publishDate: "Apr 24, 2026",
-    image: "/blog/t27.png",
+    image: "/blog/t27.webp",
     content: `
 
 La douleur au poignet due à la frappe est l'un de ces problèmes qui s'installe lentement puis devient soudainement impossible à ignorer. Un jour vous remarquez une douleur sourde après une longue session. Quelques semaines plus tard, elle est là chaque matin. Quelques mois après, elle affecte votre travail.
@@ -2731,7 +2731,7 @@ N'essayez pas de taper malgré des symptômes nerveux persistants. Les blessures
     metaDescription:
       "Vous pratiquez peut-être mal. Ces 5 habitudes de frappe courantes limitent silencieusement votre vitesse et votre précision — et la plupart des dactylographes ne le savent pas.",
     publishDate: "Mar 6, 2026",
-    image: "/blog/t21.png",
+    image: "/blog/t21.webp",
     content: `
 
 Vous pratiquez peut-être mal. Ces 5 habitudes de frappe courantes limitent silencieusement votre vitesse et votre précision — et la plupart des dactylographes ne savent même pas qu'ils les ont.
@@ -2808,7 +2808,7 @@ Aucune de ces corrections ne nécessite plus de temps. Elle nécessite un meille
     metaDescription:
       "Tout ce qu'il faut savoir pour apprendre la frappe tactile en 2026, de la position de base jusqu'a l'obtention d'un certificat de frappe professionnel.",
     publishDate: "Apr 28, 2026",
-    image: "/blog/t28.png",
+    image: "/blog/t28.webp",
     content: `
 
 Si vous n'avez jamais appris a taper correctement, ce guide est pour vous. Si vous tapez depuis des annees avec de mauvaises habitudes, voici la remise a zero que vous reportiez.

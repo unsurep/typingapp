@@ -6,7 +6,7 @@ export const blogPostsEs: BlogPost[] = [  {
     metaDescription:
       "La velocidad de escritura promedio a nivel mundial es más baja de lo que la mayoría espera. Aquí tienes tu posición según profesión, grupo de edad y nivel de experiencia en 2026.",
     publishDate: "Jan 5, 2026",
-    image: "/blog/what-is-a-good-typing-speed.png",
+    image: "/blog/what-is-a-good-typing-speed.webp",
     content: `
 
 La mayoría de las personas asumen que escriben a una velocidad promedio o superior. La mayoría está equivocada.
@@ -96,7 +96,7 @@ No es una brecha de talento. Es una brecha de práctica.
     metaDescription:
       "¿Qué generación escribe más rápido? La respuesta podría sorprenderte. Aquí tienes el desglose completo de la velocidad de escritura promedio por grupo de edad en 2026.",
     publishDate: "Jan 7, 2026",
-    image: "/blog/t2.png",
+    image: "/blog/t2.webp",
     content: `
 
 Quizás asumes que las personas más jóvenes escriben más rápido — al fin y al cabo, crecieron con la tecnología. Pero los datos cuentan una historia más compleja, y los resultados podrían sorprenderte genuinamente.
@@ -162,7 +162,7 @@ Los promedios generacionales te dan un marco de referencia, pero tu puntuación 
     slug: "what-is-a-good-typing-speed",
     metaDescription: "¿Te preguntas qué se considera un buen PPM? Conoce las velocidades de escritura promedio por profesión y cómo mejorar la tuya con práctica específica.",
     publishDate: "Jan 9, 2026",
-    image: "/blog/t3.png",
+    image: "/blog/t3.webp",
     content: `
 
 La mayoría de las personas escriben en algún lugar entre 40 y 60 palabras por minuto (PPM). Pero lo que realmente cuenta como "bueno" depende completamente de tu objetivo. Si solo escribes correos electrónicos ocasionales, 40 PPM puede ser perfectamente adecuado. Si trabajas en operaciones, soporte, entrada de datos, administración legal o transcripción, tu velocidad y precisión afectan directamente tu producción, tu confianza y tus opciones profesionales.
@@ -249,7 +249,7 @@ Una buena velocidad de escritura es la velocidad que te permite producir trabajo
     metaDescription:
       "¿Es 40 PPM una buena velocidad de escritura? Aquí tienes una respuesta honesta basada en referencias del sector, además de un plan claro para mejorar rápidamente.",
     publishDate: "Jan 11, 2026",
-    image: "/blog/t1.png",
+    image: "/blog/t1.webp",
     content: `
 
 La respuesta corta: 40 PPM es promedio. Es suficiente para el uso cotidiano del ordenador y muchos roles de oficina generales. Pero cae por debajo del umbral para la mayoría de los trabajos específicos de mecanografía — y la brecha entre donde estás y donde necesitas estar es casi con certeza más pequeña de lo que parece.
@@ -325,7 +325,7 @@ La brecha entre 40 PPM y el rango de 55–65 PPM que abre la mayoría de los rol
     metaDescription:
       "¿Crees que escribir más rápido siempre es mejor? Las matemáticas dicen lo contrario. Aquí explicamos por qué la precisión supera a la velocidad bruta — y cómo funciona realmente el PPM neto.",
     publishDate: "Jan 13, 2026",
-    image: "/blog/t4.png",
+    image: "/blog/t4.webp",
     content: `
 
 Aquí hay un dato que sorprende a la mayoría de las personas: un mecanógrafo que escribe a 80 PPM con 85% de precisión está produciendo menos texto utilizable por minuto que uno que escribe a 55 PPM con 99% de precisión.
@@ -403,7 +403,7 @@ El PPM neto es lo que miden los empleadores y lo que determina la productividad 
     metaDescription:
       "Mecanografía táctil vs caza y picoteo — ¿cuál método es realmente más rápido? Comparamos ambos honestamente, incluyendo los límites máximos de velocidad y cómo cambiar de método.",
     publishDate: "Jan 29, 2026",
-    image: "/blog/touch-typing-vs-hunt-and-peck.png",
+    image: "/blog/touch-typing-vs-hunt-and-peck.webp",
     content: `
 
 Si has estado escribiendo con dos dedos toda tu vida y alcanzas 50 PPM, quizás te preguntes: ¿vale la pena cambiar a la mecanografía táctil? Ya pareces estar bien. La respuesta honesta es más matizada de lo que la mayoría de las personas espera — y la diferencia real entre los dos métodos va mucho más allá de los simples números de velocidad.
@@ -482,7 +482,7 @@ Si escribes profesionalmente, el método caza y pica tiene un techo duro que la 
     metaDescription:
       "Muchos empleadores usan pruebas de mecanografía en el proceso de selección. Esto es lo que miden, qué puntuaciones esperan y cómo prepararte para dar lo mejor de ti.",
     publishDate: "Feb 4, 2026",
-    image: "/blog/t9.png",
+    image: "/blog/t9.webp",
     content: `
 
 Muchos buscadores de empleo se sorprenden con una prueba de mecanografía durante el proceso de solicitud. Has preparado tu currículum, practicado tus respuestas e investigado la empresa — y luego un reclutador te envía un enlace a una evaluación de mecanografía de 5 minutos. Aquí está todo lo que necesitas saber para entrar preparado y confiado.
@@ -564,7 +564,7 @@ Algunos tests también te penalizan por detenerte a corregirte a ti mismo en med
     metaDescription:
       "Desde récords de máquina de escribir en 1946 hasta campeones modernos del teclado: los 10 mecanógrafos más rápidos de la historia y qué los hizo excepcionales.",
     publishDate: "Feb 2, 2026",
-    image: "/blog/t10.png",
+    image: "/blog/t10.webp",
     content: `
 
 Los mecanógrafos más rápidos de la historia hacen sentir humilde a la mayoría de los profesionales. Cuando alguien puede escribir más de 200 palabras por minuto — eso es más rápido de lo que habla la mayoría de las personas — deja de ser una habilidad y se convierte en algo más cercano a un superpoder. Pero lo más útil de estudiar a los mecanógrafos de élite no son los números en sí. Son los métodos, hábitos y modelos mentales que los llevaron allí — muchos de los cuales se aplican igual a 60 PPM que a 200.
@@ -665,7 +665,7 @@ No necesitas escribir a 200 PPM. Pero las técnicas que llevan a alguien de 0 a 
     metaDescription:
       "Los trabajos de entrada de datos exigen un PPM concreto. Qué esperan los empleadores en 2026, cómo prepararte y cómo un certificado refuerza tu candidatura.",
     publishDate: "Jan 31, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 
 La entrada de datos es una de las categorías de trabajo remoto de nivel inicial más accesibles — y una de las más competitivas. En 2026, los empleadores reciben docenas o cientos de solicitudes para cada puesto abierto, y la velocidad de mecanografía es una de las pocas habilidades que pueden verificar objetivamente antes de una entrevista. Entender exactamente lo que esperan te ayudará a preparar tus habilidades y tu solicitud de manera efectiva.
@@ -743,7 +743,7 @@ Enviar un certificado de mecanografía con tu solicitud de entrada de datos tien
     metaDescription:
       "¿En qué puesto global está tu velocidad de mecanografía? Usa esta tabla completa de percentiles para ver exactamente cómo te comparas con otros mecanógrafos.",
     publishDate: "Feb 6, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 
 Conocer tu PPM es útil. Saber dónde te coloca esa velocidad entre todos los mecanógrafos del mundo es genuinamente motivador — especialmente cuando te das cuenta de lo alcanzable que es el top 25% con unas pocas semanas de práctica enfocada.
@@ -824,7 +824,7 @@ Toma una prueba cronometrada gratuita ahora mismo para encontrar tu PPM exacta y
     metaDescription:
       "¿Te preguntas cuánto tarda en aprenderse la mecanografía al tacto? Aquí tienes un cronograma honesto y realista - desde principiante total hasta velocidad profesional - basado en la práctica diaria.",
     publishDate: "Feb 8, 2026",
-    image: "/blog/t13.png",
+    image: "/blog/t13.webp",
     content: `
 
 La respuesta honesta: la mayoría de las personas pueden aprender los fundamentos de la escritura táctil en 2–4 semanas y alcanzar velocidad profesional dentro de 2–3 meses de práctica diaria. Pero el cronograma depende en gran medida de dónde empiezas, cuán consistentemente practicas y si estás corrigiendo viejos hábitos o construyendo desde cero.
@@ -907,7 +907,7 @@ El valor de un certificado verificado es precisamente que refleja una medición 
     metaDescription:
       "¿Debes incluir la velocidad de mecanografía en tu CV? Sí — si lo haces bien. Cómo redactarla, dónde ponerla y cómo un certificado la hace creíble.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/t14.png",
+    image: "/blog/t14.webp",
     content: `
 La velocidad de escritura es una habilidad profesional legítima que vale la pena incluir en un currículum — pero solo si lo haces correctamente. Bien hecho, señala eficiencia, profesionalismo y disposición para roles que dependen del output escrito. Mal hecho, parece relleno. Aquí está la guía definitiva.
 
@@ -1015,7 +1015,7 @@ Si listas la velocidad de escritura en tu currículum, asume que te pedirán dem
     metaDescription:
       "¿De verdad puedes cobrar por escribir desde casa? Sí — aquí tienes 9 trabajos remotos legítimos en 2026 con sueldos reales y cómo empezar.",
     publishDate: "Feb 12, 2026",
-    image: "/blog/t12.png",
+    image: "/blog/t12.webp",
     content: `
 ¿Realmente puedes ganar dinero escribiendo desde casa? Sí — y en 2026 el mercado de trabajo de escritura remota es más grande que nunca. Aquí hay 9 trabajos legítimos de escritura desde casa con tarifas de pago reales, requisitos de PPM honestos y exactamente cómo empezar con cada uno.
 
@@ -1143,7 +1143,7 @@ En los nueve roles, el patrón es el mismo: cuanto más rápido y preciso seas, 
     metaDescription:
       "La transcripción médica exige velocidad y precisión concretas. Qué necesitas en 2026 y cómo prepararte para esta carrera.",
     publishDate: "Feb 14, 2026",
-    image: "/blog/t15.png",
+    image: "/blog/t15.webp",
     content: `
 La transcripción médica es una de las carreras de escritura remota mejor pagadas disponibles — pero viene con requisitos específicos que van mucho más allá de las PPM brutas. Este campo exige un nivel de precisión que la mayoría de los trabajos de escritura no requieren, porque los documentos que produces pasan a formar parte de los registros médicos permanentes de los pacientes. Un error en un archivo de paciente no es solo un error tipográfico. Puede afectar el diagnóstico, el tratamiento y las decisiones clínicas.
 
@@ -1228,7 +1228,7 @@ El camino hacia la transcripción médica requiere más inversión inicial que e
     metaDescription:
       "¿Quieres subir de 40 a 70 PPM? Aquí tienes un plan semana a semana con tiempos de práctica diarios y hitos claros.",
     publishDate: "Feb 16, 2026",
-    image: "/blog/t11.png",
+    image: "/blog/t11.webp",
     content: `
 Pasar de 40 PPM a 70 PPM no es cuestión de talento. Es cuestión de estructura. La mayoría de los mecanógrafos que se estancan en 40–45 PPM no carecen de habilidad — carecen de un plan específico. Practican aleatoriamente, repiten los mismos ejercicios y se preguntan por qué su velocidad no avanza.
 
@@ -1332,7 +1332,7 @@ Mantén un registro simple — fecha, PPM, precisión — para cada prueba crono
     metaDescription:
       "¿Buscas trabajo en atención al cliente? Aquí tienes la velocidad exacta que necesitas para chat en vivo, soporte por email y otros puestos en 2026.",
     publishDate: "Feb 18, 2026",
-    image: "/blog/t17.png",
+    image: "/blog/t17.webp",
     content: `
 El servicio al cliente es una de las categorías más grandes de trabajo remoto, y la velocidad de escritura es un requisito fundamental — especialmente para los roles de chat en vivo donde los clientes esperan tu respuesta en tiempo real. A diferencia de la mayoría de los trabajos donde escribir es solo una de muchas tareas, el trabajo de servicio al cliente está construido alrededor de la comunicación escrita. Tu velocidad de escritura afecta directamente a cuántos clientes puedes ayudar, cuánto tiempo esperan y si se van satisfechos.
 
@@ -1415,7 +1415,7 @@ Casi todos los empleadores de servicio al cliente requieren una prueba de escrit
     metaDescription:
       "Los mecanógrafos jurídicos y los taquígrafos judiciales trabajan con el registro escrito de los procedimientos legales — pero las carreras difieren significativamente en sueldo, formación y velocidad de escritura.",
     publishDate: "Feb 20, 2026",
-    image: "/blog/t18.png",
+    image: "/blog/t18.webp",
     content: `
 Si te interesa una carrera basada en escritura rápida en el ámbito legal, normalmente hay dos rutas: **mecanógrafo o transcriptor jurídico** y **taquígrafo judicial**. Ambas tienen demanda, pueden pagar bien y premian velocidad y precisión — pero **no son lo mismo**. La respuesta corta a «¿cuál paga más?» suele ser: el **taquígrafo judicial en el techo salarial**, porque la certificación, la responsabilidad en tiempo real y la estenografía son más difíciles de sustituir. La mecanografía y transcripción jurídica aún pueden dar **muy buenos ingresos**, con **entrada mucho más rápida** y **gran flexibilidad remota**, sobre todo si te especializas.
 
@@ -1526,7 +1526,7 @@ En ambos casos, una **prueba verificable** de velocidad y precisión ayuda. Cons
     metaDescription:
       "¿Merece la pena obtener un certificado de mecanografía? Analizamos qué dicen los empleadores, qué sectores lo valoran más y cómo utilizarlo de forma efectiva.",
     publishDate: "Feb 22, 2026",
-    image: "/blog/t19.png",
+    image: "/blog/t19.webp",
     content: `
 Si vas a invertir tiempo en entrenar mecanografía, la pregunta clave no es si el certificado "se ve bien", sino si realmente te ayuda a conseguir entrevistas y ofertas.
 
@@ -1689,7 +1689,7 @@ No sustituye experiencia, criterio ni habilidades de comunicación. Pero sí pue
     metaDescription:
       "Probé 5 de los sitios de test de mecanografía más populares en 2026. Aquí tienes una comparativa honesta de características, precisión y cuál merece realmente tu tiempo.",
     publishDate: "Feb 24, 2026",
-    image: "/blog/t20.png",
+    image: "/blog/t20.webp",
     content: `
 No todos los sitios de test de mecanografía son iguales. Pasé tiempo en cinco de las plataformas más populares para darte una comparativa honesta lado a lado — para que puedas invertir tu tiempo de práctica donde realmente vale la pena.
 
@@ -1749,7 +1749,7 @@ Si tu objetivo es el entretenimiento y la competición de velocidad, Monkeytype 
     metaDescription:
       "Las herramientas de IA prometen mejorar todo — pero ¿realmente pueden hacerte escribir más rápido? Probamos las herramientas de mecanografía asistidas por IA y compartimos los resultados.",
     publishDate: "Mar 13, 2026",
-    image: "/blog/t22.png",
+    image: "/blog/t22.webp",
     content: `
 En 2026, existe una herramienta de IA para casi todas las necesidades de desarrollo de habilidades. La mejora de la mecanografía no es la excepción. Pero ¿alguna de ellas realmente funciona — y podría la IA hacerte un mejor mecanógrafo?
 
@@ -1792,7 +1792,7 @@ El camino más efectivo hacia una mejor mecanografía en 2026 es el mismo que en
     metaDescription:
       "Escribir a 100 PPM es un hito que la mayoría nunca alcanza — pero es más alcanzable de lo que parece. Así se siente y el camino exacto para lograrlo.",
     publishDate: "Mar 20, 2026",
-    image: "/blog/t23.png",
+    image: "/blog/t23.webp",
     content: `
 Cien palabras por minuto. Para la mayoría de los mecanógrafos, suena como un nivel élite reservado para fanáticos de la velocidad competitiva y estenógrafos profesionales. Pero para las personas que lo han alcanzado, la descripción más común es sorprendentemente simple: "Mis dedos finalmente mantienen el ritmo con mis pensamientos."
 
@@ -1871,7 +1871,7 @@ Más importante aún, una vez que hayas construido la memoria muscular para escr
     metaDescription:
       "Escritura en teléfono vs teclado — ¿cuál es realmente más rápida? Comparamos velocidades medias, precisión y productividad para descubrir qué método gana en 2026.",
     publishDate: "Apr 3, 2026",
-    image: "/blog/t24.png",
+    image: "/blog/t24.webp",
     content: `
 En 2026, miles de millones de personas escriben más en sus teléfonos que en teclados. La generación Z en particular creció escribiendo con los pulgares — muchos pueden redactar un mensaje con deslizamiento más rápido de lo que encuentran la tecla correcta en un teclado. Y sin embargo, para la mayoría de las tareas profesionales, escribir en teclado sigue ganando por un amplio margen.
 
@@ -1950,7 +1950,7 @@ El teléfono es un dispositivo de entrada conveniente para comunicación en ráf
     metaDescription:
       "¿Tu teclado afecta tu velocidad de escritura? Sí — significativamente. Aquí están los mejores teclados para escribir rápido en 2026, clasificados por rendimiento y valor.",
     publishDate: "Apr 10, 2026",
-    image: "/blog/t25.png",
+    image: "/blog/t25.webp",
     content: `
 
 Tu técnica importa más que tu teclado. Pero una vez que tu técnica es sólida, tu teclado puede impactar significativamente tu velocidad, comodidad y precisión — y el teclado equivocado puede frenarte silenciosamente sin que te des cuenta. Esta guía explica exactamente qué buscar y qué teclados valen tu dinero en 2026.
@@ -2048,7 +2048,7 @@ Para mecanógrafos principiantes e intermedios, la respuesta honesta es: no much
     metaDescription:
       "El PPM bruto y el PPM neto no son lo mismo. Aquí tienes qué es el PPM neto, cómo se calcula y por qué es el único número que les importa a los empleadores.",
     publishDate: "Jan 27, 2026",
-    image: "/blog/t8.png",
+    image: "/blog/t8.webp",
     content: `
 
 Cuando la mayoría de las personas hablan de su velocidad de mecanografía, citan sus PPM brutos — el número bruto de palabras que escribieron por minuto. Pero los empleadores, las pruebas de mecanografía, las certificaciones profesionales y las plataformas competitivas casi siempre usan una métrica diferente: PPM neto. Entender la diferencia entre los dos, y por qué las PPM netas son lo que realmente importa, es esencial si quieres evaluar con precisión y mejorar significativamente tu mecanografía.
@@ -2124,7 +2124,7 @@ El objetivo no es solo escribir rápido. Es escribir rápido y con precisión. C
     metaDescription:
       "Enfrenta tu próxima prueba de mecanografía en entrevista preparado y confiado. Este plan estructurado de 2 semanas mejora la velocidad, la precisión y la calma bajo presión.",
     publishDate: "Feb 3, 2026",
-    image: "/blog/prepare-for-typing-test-job-interview.png",
+    image: "/blog/prepare-for-typing-test-job-interview.webp",
     content: `
 
 Si estás solicitando puestos de entrada de datos, soporte administrativo, servicio al cliente, asistente legal o transcripción, una prueba de mecanografía es probablemente parte del proceso de entrevista. Para muchos candidatos, este paso se siente estresante porque el rendimiento se mide en vivo, en tiempo real, bajo presión. La buena noticia es que las pruebas de mecanografía son altamente entrenables — y con un plan de preparación estructurado de dos semanas, la mayoría de las personas puede mejorar significativamente tanto su puntuación como su compostura el día de la prueba.
@@ -2218,7 +2218,7 @@ Para los procesos de contratación remota en particular, un certificado verifica
     metaDescription:
       "Una historia real sobre cómo un certificado de mecanografía verificado marcó la diferencia entre ninguna respuesta y tres solicitudes de entrevista en dos semanas.",
     publishDate: "Feb 10, 2026",
-    image: "/blog/typing-certificate-helped-land-remote-job.png",
+    image: "/blog/t7.webp",
     content: `
 
 Hace seis meses, me estaba postulando para puestos de entrada de datos remotos y no recibía ninguna respuesta. Mi currículum era sólido: formato limpio, experiencia relevante, sin brechas. Mis cartas de presentación estaban adaptadas a cada puesto. Me postulaba de manera constante, al menos cinco posiciones por semana. Pero competía contra cientos de solicitantes por cada oferta y no tenía nada que me diferenciara de verdad.
@@ -2288,7 +2288,7 @@ Si te estás postulando para puestos remotos que requieren algún nivel de veloc
     metaDescription:
       "Un certificado de mecanografía convierte una afirmación común en evidencia verificada. Aprende cómo obtener uno en Typingverified y cómo usarlo de manera efectiva en tus solicitudes de empleo.",
     publishDate: "Jan 21, 2026",
-    image: "/blog/how-to-earn-typing-certificate.png",
+    image: "/blog/how-to-earn-typing-certificate.webp",
     content: `
 
 Un certificado de mecanografía es un documento práctico de prueba de habilidades. Muestra a empleadores, clientes o programas de formación que puedes escribir a una velocidad verificada y con un nivel de precisión verificado. En un mercado laboral competitivo — especialmente para puestos remotos donde cientos de candidatos se postulan para la misma posición — esa simple prueba puede ayudar a que tu solicitud destaque más rápido que cualquier afirmación genérica de "mecanógrafo rápido" en un currículum.
@@ -2372,7 +2372,7 @@ Si estás listo para obtener el tuyo, el camino es sencillo: establece tu línea
     metaDescription:
       "¿Buscas trabajos desde casa que se ajusten a tus habilidades de mecanografía? Aquí hay 10 trabajos remotos en 2026 que requieren mecanografía rápida y precisa — y cómo calificar.",
     publishDate: "Jan 19, 2026",
-    image: "/blog/t6.png",
+    image: "/blog/t6.webp",
     content: `
 
 Si puedes escribir rápido y con precisión, tienes una habilidad comercializable que está en alta demanda ahora mismo. Los empleadores remotos en múltiples industrias están contratando activamente para roles de mecanografía intensiva — y muchos de ellos no requieren un título, años de experiencia o formación especializada para comenzar.
@@ -2464,7 +2464,7 @@ Si aún no estás en el umbral de PPM para el rol que deseas, la brecha es casi 
     metaDescription:
       "Me comprometí con un desafío de velocidad de mecanografía de 30 días. Aquí está mi registro honesto de progreso, qué funcionó, qué no, y cuánto mejoró realmente mi PPM.",
     publishDate: "Jan 17, 2026",
-    image: "/blog/t5.png",
+    image: "/blog/t5.webp",
     content: `
 
 Tenía un problema. Había estado escribiendo todos los días durante años — correos electrónicos, informes, mensajes — y no tenía idea de qué tan rápido era realmente. Asumí que era decente. Estaba equivocado.
@@ -2549,7 +2549,7 @@ La brecha entre dónde está la mayoría de las personas y dónde creen que est�
     metaDescription:
       "¿Buscas frases de práctica de mecanografía que realmente mejoren tu velocidad? Aquí tienes 30 frases cuidadosamente elegidas que se enfocan en precisión, velocidad y patrones de palabras comunes.",
     publishDate: "Apr 17, 2026",
-    image: "/blog/t26.png",
+    image: "/blog/t26.webp",
     content: `
 
 No todos los textos de práctica son igualmente útiles. Los generadores de palabras aleatorias desarrollan familiaridad básica con los dedos, pero no replican los patrones que te ralentizan en la escritura real. Las oraciones de práctica dirigidas — elegidas por combinaciones específicas de letras, estructuras de palabras comunes y cobertura de filas del teclado — desarrollan la velocidad de manera mucho más eficiente porque ejercen presión exactamente en los puntos donde la mayoría de los mecanógrafos pierden tiempo.
@@ -2659,7 +2659,7 @@ Pega cada oración en un editor de texto y escríbela repetidamente hasta que pu
     metaDescription:
       "El dolor de muñeca por mecanografiar es prevenible. Aprende las causas reales y las soluciones de configuración, técnica y estiramiento que realmente funcionan.",
     publishDate: "Apr 24, 2026",
-    image: "/blog/t27.png",
+    image: "/blog/t27.webp",
     content: `
 
 El dolor de muñeca por mecanografiar es uno de esos problemas que aparece gradualmente y luego de repente se vuelve imposible de ignorar. Un día notas un dolor sordo después de una sesión larga. Unas semanas después está ahí cada mañana. Unos meses más tarde, está afectando tu trabajo.
@@ -2731,7 +2731,7 @@ No intentes escribir a pesar de síntomas nerviosos persistentes. Las lesiones p
     metaDescription:
       "Puede que estés practicando mal. Estos 5 hábitos de escritura comunes limitan silenciosamente tu velocidad y precisión — y la mayoría de los mecanógrafos no lo saben.",
     publishDate: "Mar 6, 2026",
-    image: "/blog/t21.png",
+    image: "/blog/t21.webp",
     content: `
 
 Puede que estés practicando mal. Estos 5 hábitos de escritura comunes están limitando silenciosamente tu velocidad y precisión — y la mayoría de los mecanógrafos ni siquiera saben que los tienen.
@@ -2808,7 +2808,7 @@ Ninguna de estas correcciones requiere más tiempo. Requiere mejor tiempo. Veint
     metaDescription:
       "Todo lo que necesitas para aprender mecanografia al tacto en 2026, desde tu primera practica en la fila base hasta conseguir un certificado profesional.",
     publishDate: "Apr 28, 2026",
-    image: "/blog/t28.png",
+    image: "/blog/t28.webp",
     content: `
 
 Si nunca aprendiste a escribir correctamente, esta es la guia que necesitas. Si llevas anos escribiendo con malos habitos, este es el reinicio que llevas tiempo posponiendo.
